@@ -1,6 +1,6 @@
 # Georgia XC v2 — forecasts conditioned on observations
 
-Issued: 2026-12-04T03:32:19.518294+00:00 UTC
+Issued: 2026-12-04T17:22:42.524207+00:00 UTC
 
 **These are NOT safe-to-fly or all-day flyability probabilities.**
 
@@ -10,8 +10,8 @@ Only registered sites with >=15 historical site-days and lead D−1 get experime
 
 | Start | D−1 wind 10m FROM | Normal component | Ridge pattern | Thermal pattern | Low cloud | Gusts |
 |---|---|---:|---:|---:|---:|---:|
-| Лалискури | 1.8 m/s @359° | 1.8 | 0% | 10% | 15.33% | 6.6 m/s |
-| Гудаури район | 1.1 m/s @132° | — | 5% | 8% | 100.0% | 6.1 m/s |
+| Лалискури | 2.1 m/s @2° | 2.06 | 0% | 10% | 11.83% | 6.4 m/s |
+| Гудаури район | 1.1 m/s @139° | — | 5% | 8% | 100.0% | 6.2 m/s |
 
 The percentages represent expected fraction of tracks showing a **heuristic signature conditioned on a flight**, NOT percentage chance of flying. Models without clear holdout weather improvement default to site/season baseline.
 
