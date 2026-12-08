@@ -1,5 +1,11 @@
 {
-  "generated_at_utc": "2026-12-08T03:37:31.867647+00:00",
-  "successful": 57,
-  "errors": []
+  "generated_at_utc": "2026-12-08T20:33:15.898494+00:00",
+  "successful": 56,
+  "errors": [
+    {
+      "point": "tsivi",
+      "model": "icon",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ]
 }
