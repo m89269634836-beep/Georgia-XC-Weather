@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23T09:01:46.555507+00:00",
+  "generated_utc": "2026-12-24T09:16:10.180171+00:00",
   "trained_version": "xc-v2-2026-11-21",
   "never_safe_to_launch_score": true,
   "weather_adjustments_activated": {
@@ -16,28 +16,28 @@
   ],
   "rows": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "forecast_lead_days": 1,
       "site": "lalisquri",
       "site_name": "Лалискури",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 36,
       "wind10": {
-        "mean_speed_ms": 0.59,
-        "wind_from_deg": 130,
-        "resultant_speed_ms": 0.52
+        "mean_speed_ms": 0.32,
+        "wind_from_deg": 194,
+        "resultant_speed_ms": 0.28
       },
       "wind80": {
-        "mean_speed_ms": 0.91,
-        "wind_from_deg": 122,
-        "resultant_speed_ms": 0.82
+        "mean_speed_ms": 0.52,
+        "wind_from_deg": 260,
+        "resultant_speed_ms": 0.3
       },
-      "wind_component_to_confirmed_windward_slope_ms": -0.38,
-      "surface_gust_max_ms": 4.1,
-      "cloud_pct": 60.33,
+      "wind_component_to_confirmed_windward_slope_ms": -0.31,
+      "surface_gust_max_ms": 3.6,
+      "cloud_pct": 90.33,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 327.67,
+      "radiation_wm2": 249.5,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": {
         "ridge_signature_rate": {
@@ -65,785 +65,576 @@
       "unverified_reasons": []
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "forecast_lead_days": 2,
       "site": "lalisquri",
       "site_name": "Лалискури",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 36,
       "wind10": {
-        "mean_speed_ms": 0.36,
-        "wind_from_deg": 172,
-        "resultant_speed_ms": 0.12
-      },
-      "wind80": {
-        "mean_speed_ms": 0.62,
-        "wind_from_deg": 241,
-        "resultant_speed_ms": 0.2
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.36,
-      "surface_gust_max_ms": 3.9,
-      "cloud_pct": 84.5,
-      "cloud_low_pct": 0.17,
-      "radiation_wm2": 272.67,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "lalisquri",
-      "site_name": "Лалискури",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 36,
-      "wind10": {
-        "mean_speed_ms": 0.67,
-        "wind_from_deg": 147,
-        "resultant_speed_ms": 0.49
-      },
-      "wind80": {
-        "mean_speed_ms": 1.18,
-        "wind_from_deg": 154,
-        "resultant_speed_ms": 1.05
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.56,
-      "surface_gust_max_ms": 3.4,
-      "cloud_pct": 82.67,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 254.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "forecast_lead_days": 4,
-      "site": "lalisquri",
-      "site_name": "Лалискури",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 36,
-      "wind10": {
-        "mean_speed_ms": 0.5,
-        "wind_from_deg": 76,
-        "resultant_speed_ms": 0.43
-      },
-      "wind80": {
-        "mean_speed_ms": 0.84,
-        "wind_from_deg": 82,
-        "resultant_speed_ms": 0.8
-      },
-      "wind_component_to_confirmed_windward_slope_ms": 0.12,
-      "surface_gust_max_ms": 3.4,
-      "cloud_pct": 88.67,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 268.0,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "forecast_lead_days": 5,
-      "site": "lalisquri",
-      "site_name": "Лалискури",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 36,
-      "wind10": {
-        "mean_speed_ms": 0.83,
-        "wind_from_deg": 289,
-        "resultant_speed_ms": 0.81
-      },
-      "wind80": {
-        "mean_speed_ms": 1.4,
-        "wind_from_deg": 293,
-        "resultant_speed_ms": 1.4
-      },
-      "wind_component_to_confirmed_windward_slope_ms": 0.27,
-      "surface_gust_max_ms": 2.9,
-      "cloud_pct": 62.83,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 255.67,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "forecast_lead_days": 6,
-      "site": "lalisquri",
-      "site_name": "Лалискури",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 36,
-      "wind10": {
-        "mean_speed_ms": 3.23,
-        "wind_from_deg": 287,
-        "resultant_speed_ms": 3.22
-      },
-      "wind80": {
-        "mean_speed_ms": 5.45,
-        "wind_from_deg": 284,
-        "resultant_speed_ms": 5.45
-      },
-      "wind_component_to_confirmed_windward_slope_ms": 0.94,
-      "surface_gust_max_ms": 10.2,
-      "cloud_pct": 88.5,
-      "cloud_low_pct": 31.33,
-      "radiation_wm2": 277.67,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "forecast_lead_days": 1,
-      "site": "jidgeti",
-      "site_name": "Джиджети",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 5,
-      "wind10": {
-        "mean_speed_ms": 0.54,
-        "wind_from_deg": 153,
-        "resultant_speed_ms": 0.47
-      },
-      "wind80": {
-        "mean_speed_ms": 0.96,
-        "wind_from_deg": 147,
-        "resultant_speed_ms": 0.91
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.48,
-      "surface_gust_max_ms": 3.9,
-      "cloud_pct": 63.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 324.5,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": []
-    },
-    {
-      "date": "2026-12-25",
-      "forecast_lead_days": 2,
-      "site": "jidgeti",
-      "site_name": "Джиджети",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 5,
-      "wind10": {
-        "mean_speed_ms": 0.36,
-        "wind_from_deg": 168,
-        "resultant_speed_ms": 0.24
-      },
-      "wind80": {
-        "mean_speed_ms": 0.52,
-        "wind_from_deg": 97,
-        "resultant_speed_ms": 0.39
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.35,
-      "surface_gust_max_ms": 3.1,
-      "cloud_pct": 93.83,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 255.33,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "jidgeti",
-      "site_name": "Джиджети",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 5,
-      "wind10": {
-        "mean_speed_ms": 0.33,
-        "wind_from_deg": 175,
-        "resultant_speed_ms": 0.2
-      },
-      "wind80": {
-        "mean_speed_ms": 0.58,
-        "wind_from_deg": 152,
-        "resultant_speed_ms": 0.48
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.33,
-      "surface_gust_max_ms": 3.0,
-      "cloud_pct": 73.5,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 281.33,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "forecast_lead_days": 4,
-      "site": "jidgeti",
-      "site_name": "Джиджети",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 5,
-      "wind10": {
-        "mean_speed_ms": 0.57,
-        "wind_from_deg": 138,
-        "resultant_speed_ms": 0.47
-      },
-      "wind80": {
-        "mean_speed_ms": 1.15,
-        "wind_from_deg": 133,
-        "resultant_speed_ms": 1.09
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.42,
-      "surface_gust_max_ms": 5.4,
-      "cloud_pct": 54.5,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 303.5,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "forecast_lead_days": 5,
-      "site": "jidgeti",
-      "site_name": "Джиджети",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 5,
-      "wind10": {
-        "mean_speed_ms": 0.39,
+        "mean_speed_ms": 0.35,
         "wind_from_deg": 158,
-        "resultant_speed_ms": 0.22
+        "resultant_speed_ms": 0.27
       },
       "wind80": {
         "mean_speed_ms": 0.79,
-        "wind_from_deg": 159,
-        "resultant_speed_ms": 0.68
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.36,
-      "surface_gust_max_ms": 3.9,
-      "cloud_pct": 84.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 285.0,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "forecast_lead_days": 6,
-      "site": "jidgeti",
-      "site_name": "Джиджети",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 5,
-      "wind10": {
-        "mean_speed_ms": 1.88,
-        "wind_from_deg": 261,
-        "resultant_speed_ms": 1.84
-      },
-      "wind80": {
-        "mean_speed_ms": 3.01,
-        "wind_from_deg": 266,
-        "resultant_speed_ms": 2.96
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.29,
-      "surface_gust_max_ms": 9.2,
-      "cloud_pct": 86.83,
-      "cloud_low_pct": 35.17,
-      "radiation_wm2": 281.17,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "forecast_lead_days": 1,
-      "site": "ananuri",
-      "site_name": "Ананури",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 5,
-      "wind10": {
-        "mean_speed_ms": 0.77,
-        "wind_from_deg": 92,
-        "resultant_speed_ms": 0.55
-      },
-      "wind80": {
-        "mean_speed_ms": 1.39,
-        "wind_from_deg": 107,
-        "resultant_speed_ms": 1.31
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.03,
-      "surface_gust_max_ms": 4.5,
-      "cloud_pct": 60.83,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 326.17,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": []
-    },
-    {
-      "date": "2026-12-25",
-      "forecast_lead_days": 2,
-      "site": "ananuri",
-      "site_name": "Ананури",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 5,
-      "wind10": {
-        "mean_speed_ms": 0.78,
-        "wind_from_deg": 83,
-        "resultant_speed_ms": 0.69
-      },
-      "wind80": {
-        "mean_speed_ms": 1.53,
-        "wind_from_deg": 93,
-        "resultant_speed_ms": 1.51
-      },
-      "wind_component_to_confirmed_windward_slope_ms": 0.1,
-      "surface_gust_max_ms": 4.1,
-      "cloud_pct": 93.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 242.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "ananuri",
-      "site_name": "Ананури",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 5,
-      "wind10": {
-        "mean_speed_ms": 0.41,
-        "wind_from_deg": 120,
-        "resultant_speed_ms": 0.23
-      },
-      "wind80": {
-        "mean_speed_ms": 1.07,
-        "wind_from_deg": 128,
-        "resultant_speed_ms": 1.0
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.2,
-      "surface_gust_max_ms": 3.4,
-      "cloud_pct": 67.5,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 303.67,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "forecast_lead_days": 4,
-      "site": "ananuri",
-      "site_name": "Ананури",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 5,
-      "wind10": {
-        "mean_speed_ms": 0.51,
-        "wind_from_deg": 162,
-        "resultant_speed_ms": 0.21
-      },
-      "wind80": {
-        "mean_speed_ms": 1.16,
-        "wind_from_deg": 159,
-        "resultant_speed_ms": 0.9
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.49,
-      "surface_gust_max_ms": 5.8,
-      "cloud_pct": 56.17,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 303.5,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "forecast_lead_days": 5,
-      "site": "ananuri",
-      "site_name": "Ананури",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 5,
-      "wind10": {
-        "mean_speed_ms": 0.7,
-        "wind_from_deg": 25,
-        "resultant_speed_ms": 0.59
-      },
-      "wind80": {
-        "mean_speed_ms": 1.3,
-        "wind_from_deg": 52,
-        "resultant_speed_ms": 1.11
-      },
-      "wind_component_to_confirmed_windward_slope_ms": 0.63,
-      "surface_gust_max_ms": 6.1,
-      "cloud_pct": 77.83,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 279.67,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "forecast_lead_days": 6,
-      "site": "ananuri",
-      "site_name": "Ананури",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 5,
-      "wind10": {
-        "mean_speed_ms": 1.39,
-        "wind_from_deg": 255,
-        "resultant_speed_ms": 1.38
-      },
-      "wind80": {
-        "mean_speed_ms": 2.18,
-        "wind_from_deg": 256,
-        "resultant_speed_ms": 2.18
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.36,
-      "surface_gust_max_ms": 10.1,
-      "cloud_pct": 92.5,
-      "cloud_low_pct": 32.83,
-      "radiation_wm2": 256.17,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "forecast_lead_days": 1,
-      "site": "tsivi",
-      "site_name": "Циви",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 1,
-      "wind10": {
-        "mean_speed_ms": 0.95,
-        "wind_from_deg": 154,
-        "resultant_speed_ms": 0.92
-      },
-      "wind80": {
-        "mean_speed_ms": 1.25,
-        "wind_from_deg": 147,
-        "resultant_speed_ms": 1.21
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.85,
-      "surface_gust_max_ms": 4.5,
-      "cloud_pct": 59.67,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 327.67,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "fewer than 15 historical multi-flight site-days"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "forecast_lead_days": 2,
-      "site": "tsivi",
-      "site_name": "Циви",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 1,
-      "wind10": {
-        "mean_speed_ms": 0.96,
-        "wind_from_deg": 167,
-        "resultant_speed_ms": 0.85
-      },
-      "wind80": {
-        "mean_speed_ms": 1.36,
         "wind_from_deg": 160,
-        "resultant_speed_ms": 1.02
+        "resultant_speed_ms": 0.72
       },
-      "wind_component_to_confirmed_windward_slope_ms": -0.94,
-      "surface_gust_max_ms": 4.5,
-      "cloud_pct": 89.67,
-      "cloud_low_pct": 1.33,
-      "radiation_wm2": 264.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "fewer than 15 historical multi-flight site-days",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "tsivi",
-      "site_name": "Циви",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 1,
-      "wind10": {
-        "mean_speed_ms": 0.5,
-        "wind_from_deg": 187,
-        "resultant_speed_ms": 0.42
-      },
-      "wind80": {
-        "mean_speed_ms": 0.43,
-        "wind_from_deg": 220,
-        "resultant_speed_ms": 0.28
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.5,
-      "surface_gust_max_ms": 3.2,
-      "cloud_pct": 79.17,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 265.33,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "fewer than 15 historical multi-flight site-days",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "forecast_lead_days": 4,
-      "site": "tsivi",
-      "site_name": "Циви",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 1,
-      "wind10": {
-        "mean_speed_ms": 0.51,
-        "wind_from_deg": 213,
-        "resultant_speed_ms": 0.34
-      },
-      "wind80": {
-        "mean_speed_ms": 0.79,
-        "wind_from_deg": 261,
-        "resultant_speed_ms": 0.53
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.43,
-      "surface_gust_max_ms": 2.8,
-      "cloud_pct": 94.5,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 267.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "fewer than 15 historical multi-flight site-days",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "forecast_lead_days": 5,
-      "site": "tsivi",
-      "site_name": "Циви",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 1,
-      "wind10": {
-        "mean_speed_ms": 0.4,
-        "wind_from_deg": 239,
-        "resultant_speed_ms": 0.1
-      },
-      "wind80": {
-        "mean_speed_ms": 0.87,
-        "wind_from_deg": 49,
-        "resultant_speed_ms": 0.49
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.21,
-      "surface_gust_max_ms": 3.4,
-      "cloud_pct": 70.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 267.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "fewer than 15 historical multi-flight site-days",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "forecast_lead_days": 6,
-      "site": "tsivi",
-      "site_name": "Циви",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 1,
-      "wind10": {
-        "mean_speed_ms": 1.41,
-        "wind_from_deg": 262,
-        "resultant_speed_ms": 1.4
-      },
-      "wind80": {
-        "mean_speed_ms": 2.17,
-        "wind_from_deg": 281,
-        "resultant_speed_ms": 2.12
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.2,
-      "surface_gust_max_ms": 8.8,
-      "cloud_pct": 93.83,
-      "cloud_low_pct": 28.0,
-      "radiation_wm2": 265.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "fewer than 15 historical multi-flight site-days",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "forecast_lead_days": 1,
-      "site": "udzilaurta",
-      "site_name": "Удзилаурта",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 2,
-      "wind10": {
-        "mean_speed_ms": 0.57,
-        "wind_from_deg": 136,
-        "resultant_speed_ms": 0.48
-      },
-      "wind80": {
-        "mean_speed_ms": 1.21,
-        "wind_from_deg": 122,
-        "resultant_speed_ms": 1.17
-      },
-      "wind_component_to_confirmed_windward_slope_ms": -0.23,
-      "surface_gust_max_ms": 4.3,
-      "cloud_pct": 71.67,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 321.5,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "fewer than 15 historical multi-flight site-days"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "forecast_lead_days": 2,
-      "site": "udzilaurta",
-      "site_name": "Удзилаурта",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 2,
-      "wind10": {
-        "mean_speed_ms": 0.53,
-        "wind_from_deg": 106,
-        "resultant_speed_ms": 0.43
-      },
-      "wind80": {
-        "mean_speed_ms": 1.05,
-        "wind_from_deg": 113,
-        "resultant_speed_ms": 0.99
-      },
-      "wind_component_to_confirmed_windward_slope_ms": 0.06,
-      "surface_gust_max_ms": 3.6,
-      "cloud_pct": 90.33,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 261.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "fewer than 15 historical multi-flight site-days",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "udzilaurta",
-      "site_name": "Удзилаурта",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 2,
-      "wind10": {
-        "mean_speed_ms": 0.62,
-        "wind_from_deg": 79,
-        "resultant_speed_ms": 0.49
-      },
-      "wind80": {
-        "mean_speed_ms": 1.43,
-        "wind_from_deg": 74,
-        "resultant_speed_ms": 1.31
-      },
-      "wind_component_to_confirmed_windward_slope_ms": 0.34,
-      "surface_gust_max_ms": 4.1,
-      "cloud_pct": 85.0,
+      "wind_component_to_confirmed_windward_slope_ms": -0.32,
+      "surface_gust_max_ms": 2.9,
+      "cloud_pct": 83.17,
       "cloud_low_pct": 0.0,
       "radiation_wm2": 258.83,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "forecast_lead_days": 3,
+      "site": "lalisquri",
+      "site_name": "Лалискури",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 36,
+      "wind10": {
+        "mean_speed_ms": 0.53,
+        "wind_from_deg": 75,
+        "resultant_speed_ms": 0.46
+      },
+      "wind80": {
+        "mean_speed_ms": 0.85,
+        "wind_from_deg": 83,
+        "resultant_speed_ms": 0.82
+      },
+      "wind_component_to_confirmed_windward_slope_ms": 0.14,
+      "surface_gust_max_ms": 3.8,
+      "cloud_pct": 29.5,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 303.5,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "forecast_lead_days": 4,
+      "site": "lalisquri",
+      "site_name": "Лалискури",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 36,
+      "wind10": {
+        "mean_speed_ms": 0.38,
+        "wind_from_deg": 297,
+        "resultant_speed_ms": 0.04
+      },
+      "wind80": {
+        "mean_speed_ms": 0.73,
+        "wind_from_deg": 59,
+        "resultant_speed_ms": 0.06
+      },
+      "wind_component_to_confirmed_windward_slope_ms": 0.17,
+      "surface_gust_max_ms": 2.9,
+      "cloud_pct": 54.0,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 291.67,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "forecast_lead_days": 5,
+      "site": "lalisquri",
+      "site_name": "Лалискури",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 36,
+      "wind10": {
+        "mean_speed_ms": 0.69,
+        "wind_from_deg": 292,
+        "resultant_speed_ms": 0.66
+      },
+      "wind80": {
+        "mean_speed_ms": 1.26,
+        "wind_from_deg": 290,
+        "resultant_speed_ms": 1.24
+      },
+      "wind_component_to_confirmed_windward_slope_ms": 0.26,
+      "surface_gust_max_ms": 10.2,
+      "cloud_pct": 32.17,
+      "cloud_low_pct": 2.17,
+      "radiation_wm2": 314.67,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "lalisquri",
+      "site_name": "Лалискури",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 36,
+      "wind10": {
+        "mean_speed_ms": 2.04,
+        "wind_from_deg": 266,
+        "resultant_speed_ms": 2.0
+      },
+      "wind80": {
+        "mean_speed_ms": 3.43,
+        "wind_from_deg": 269,
+        "resultant_speed_ms": 3.43
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.14,
+      "surface_gust_max_ms": 7.3,
+      "cloud_pct": 78.33,
+      "cloud_low_pct": 50.83,
+      "radiation_wm2": 279.33,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "forecast_lead_days": 1,
+      "site": "jidgeti",
+      "site_name": "Джиджети",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 5,
+      "wind10": {
+        "mean_speed_ms": 0.35,
+        "wind_from_deg": 138,
+        "resultant_speed_ms": 0.27
+      },
+      "wind80": {
+        "mean_speed_ms": 0.88,
+        "wind_from_deg": 96,
+        "resultant_speed_ms": 0.73
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.26,
+      "surface_gust_max_ms": 3.4,
+      "cloud_pct": 93.0,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 232.17,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": []
+    },
+    {
+      "date": "2026-12-26",
+      "forecast_lead_days": 2,
+      "site": "jidgeti",
+      "site_name": "Джиджети",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 5,
+      "wind10": {
+        "mean_speed_ms": 0.31,
+        "wind_from_deg": 164,
+        "resultant_speed_ms": 0.24
+      },
+      "wind80": {
+        "mean_speed_ms": 0.5,
+        "wind_from_deg": 159,
+        "resultant_speed_ms": 0.45
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.3,
+      "surface_gust_max_ms": 2.9,
+      "cloud_pct": 86.67,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 266.0,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "forecast_lead_days": 3,
+      "site": "jidgeti",
+      "site_name": "Джиджети",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 5,
+      "wind10": {
+        "mean_speed_ms": 0.49,
+        "wind_from_deg": 187,
+        "resultant_speed_ms": 0.37
+      },
+      "wind80": {
+        "mean_speed_ms": 0.92,
+        "wind_from_deg": 185,
+        "resultant_speed_ms": 0.72
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.49,
+      "surface_gust_max_ms": 3.0,
+      "cloud_pct": 31.83,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 344.67,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "forecast_lead_days": 4,
+      "site": "jidgeti",
+      "site_name": "Джиджети",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 5,
+      "wind10": {
+        "mean_speed_ms": 0.46,
+        "wind_from_deg": 170,
+        "resultant_speed_ms": 0.3
+      },
+      "wind80": {
+        "mean_speed_ms": 0.98,
+        "wind_from_deg": 164,
+        "resultant_speed_ms": 0.83
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.45,
+      "surface_gust_max_ms": 3.9,
+      "cloud_pct": 67.5,
+      "cloud_low_pct": 1.0,
+      "radiation_wm2": 308.0,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "forecast_lead_days": 5,
+      "site": "jidgeti",
+      "site_name": "Джиджети",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 5,
+      "wind10": {
+        "mean_speed_ms": 1.04,
+        "wind_from_deg": 257,
+        "resultant_speed_ms": 0.84
+      },
+      "wind80": {
+        "mean_speed_ms": 1.98,
+        "wind_from_deg": 263,
+        "resultant_speed_ms": 1.82
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.23,
+      "surface_gust_max_ms": 9.2,
+      "cloud_pct": 33.33,
+      "cloud_low_pct": 6.83,
+      "radiation_wm2": 343.67,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "jidgeti",
+      "site_name": "Джиджети",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 5,
+      "wind10": {
+        "mean_speed_ms": 1.06,
+        "wind_from_deg": 262,
+        "resultant_speed_ms": 0.86
+      },
+      "wind80": {
+        "mean_speed_ms": 1.63,
+        "wind_from_deg": 263,
+        "resultant_speed_ms": 1.44
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.15,
+      "surface_gust_max_ms": 4.6,
+      "cloud_pct": 43.5,
+      "cloud_low_pct": 41.67,
+      "radiation_wm2": 302.67,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "forecast_lead_days": 1,
+      "site": "ananuri",
+      "site_name": "Ананури",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 5,
+      "wind10": {
+        "mean_speed_ms": 0.64,
+        "wind_from_deg": 83,
+        "resultant_speed_ms": 0.52
+      },
+      "wind80": {
+        "mean_speed_ms": 1.37,
+        "wind_from_deg": 93,
+        "resultant_speed_ms": 1.35
+      },
+      "wind_component_to_confirmed_windward_slope_ms": 0.08,
+      "surface_gust_max_ms": 4.2,
+      "cloud_pct": 94.17,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 210.67,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": []
+    },
+    {
+      "date": "2026-12-26",
+      "forecast_lead_days": 2,
+      "site": "ananuri",
+      "site_name": "Ананури",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 5,
+      "wind10": {
+        "mean_speed_ms": 0.42,
+        "wind_from_deg": 128,
+        "resultant_speed_ms": 0.27
+      },
+      "wind80": {
+        "mean_speed_ms": 1.16,
+        "wind_from_deg": 128,
+        "resultant_speed_ms": 1.12
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.26,
+      "surface_gust_max_ms": 3.0,
+      "cloud_pct": 84.5,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 278.17,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "forecast_lead_days": 3,
+      "site": "ananuri",
+      "site_name": "Ананури",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 5,
+      "wind10": {
+        "mean_speed_ms": 0.49,
+        "wind_from_deg": 184,
+        "resultant_speed_ms": 0.22
+      },
+      "wind80": {
+        "mean_speed_ms": 1.05,
+        "wind_from_deg": 170,
+        "resultant_speed_ms": 0.84
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.49,
+      "surface_gust_max_ms": 4.0,
+      "cloud_pct": 29.5,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 340.67,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "forecast_lead_days": 4,
+      "site": "ananuri",
+      "site_name": "Ананури",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 5,
+      "wind10": {
+        "mean_speed_ms": 0.54,
+        "wind_from_deg": 33,
+        "resultant_speed_ms": 0.18
+      },
+      "wind80": {
+        "mean_speed_ms": 0.94,
+        "wind_from_deg": 97,
+        "resultant_speed_ms": 0.62
+      },
+      "wind_component_to_confirmed_windward_slope_ms": 0.45,
+      "surface_gust_max_ms": 6.1,
+      "cloud_pct": 74.67,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 299.0,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "forecast_lead_days": 5,
+      "site": "ananuri",
+      "site_name": "Ананури",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 5,
+      "wind10": {
+        "mean_speed_ms": 1.02,
+        "wind_from_deg": 243,
+        "resultant_speed_ms": 0.65
+      },
+      "wind80": {
+        "mean_speed_ms": 1.71,
+        "wind_from_deg": 234,
+        "resultant_speed_ms": 1.58
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.46,
+      "surface_gust_max_ms": 10.1,
+      "cloud_pct": 59.5,
+      "cloud_low_pct": 10.5,
+      "radiation_wm2": 327.0,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "ananuri",
+      "site_name": "Ананури",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 5,
+      "wind10": {
+        "mean_speed_ms": 0.92,
+        "wind_from_deg": 312,
+        "resultant_speed_ms": 0.52
+      },
+      "wind80": {
+        "mean_speed_ms": 1.28,
+        "wind_from_deg": 278,
+        "resultant_speed_ms": 1.02
+      },
+      "wind_component_to_confirmed_windward_slope_ms": 0.62,
+      "surface_gust_max_ms": 5.6,
+      "cloud_pct": 34.5,
+      "cloud_low_pct": 33.67,
+      "radiation_wm2": 244.33,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "forecast_lead_days": 1,
+      "site": "tsivi",
+      "site_name": "Циви",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 1,
+      "wind10": {
+        "mean_speed_ms": 0.84,
+        "wind_from_deg": 172,
+        "resultant_speed_ms": 0.72
+      },
+      "wind80": {
+        "mean_speed_ms": 1.16,
+        "wind_from_deg": 159,
+        "resultant_speed_ms": 0.64
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.83,
+      "surface_gust_max_ms": 4.5,
+      "cloud_pct": 91.67,
+      "cloud_low_pct": 1.33,
+      "radiation_wm2": 235.83,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "fewer than 15 historical multi-flight site-days"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "forecast_lead_days": 2,
+      "site": "tsivi",
+      "site_name": "Циви",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 1,
+      "wind10": {
+        "mean_speed_ms": 0.42,
+        "wind_from_deg": 175,
+        "resultant_speed_ms": 0.38
+      },
+      "wind80": {
+        "mean_speed_ms": 0.44,
+        "wind_from_deg": 149,
+        "resultant_speed_ms": 0.09
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.42,
+      "surface_gust_max_ms": 3.2,
+      "cloud_pct": 75.17,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 266.17,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
         "fewer than 15 historical multi-flight site-days",
         "D-1 training lead does not match today's lead; score withheld"
       ]
     },
     {
       "date": "2026-12-27",
-      "forecast_lead_days": 4,
-      "site": "udzilaurta",
-      "site_name": "Удзилаурта",
+      "forecast_lead_days": 3,
+      "site": "tsivi",
+      "site_name": "Циви",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 2,
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 1,
       "wind10": {
-        "mean_speed_ms": 0.85,
-        "wind_from_deg": 200,
-        "resultant_speed_ms": 0.85
+        "mean_speed_ms": 0.55,
+        "wind_from_deg": 199,
+        "resultant_speed_ms": 0.51
       },
       "wind80": {
-        "mean_speed_ms": 1.93,
-        "wind_from_deg": 197,
-        "resultant_speed_ms": 1.92
+        "mean_speed_ms": 0.68,
+        "wind_from_deg": 223,
+        "resultant_speed_ms": 0.6
       },
-      "wind_component_to_confirmed_windward_slope_ms": -0.85,
-      "surface_gust_max_ms": 6.9,
-      "cloud_pct": 53.17,
-      "cloud_low_pct": 1.33,
-      "radiation_wm2": 322.83,
+      "wind_component_to_confirmed_windward_slope_ms": -0.52,
+      "surface_gust_max_ms": 3.3,
+      "cloud_pct": 33.17,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 328.67,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -853,27 +644,206 @@
     },
     {
       "date": "2026-12-28",
+      "forecast_lead_days": 4,
+      "site": "tsivi",
+      "site_name": "Циви",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 1,
+      "wind10": {
+        "mean_speed_ms": 0.3,
+        "wind_from_deg": 160,
+        "resultant_speed_ms": 0.25
+      },
+      "wind80": {
+        "mean_speed_ms": 0.55,
+        "wind_from_deg": 99,
+        "resultant_speed_ms": 0.21
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.28,
+      "surface_gust_max_ms": 3.4,
+      "cloud_pct": 62.17,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 280.0,
+      "rain_daytime_mm": 0.21,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "fewer than 15 historical multi-flight site-days",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-29",
       "forecast_lead_days": 5,
+      "site": "tsivi",
+      "site_name": "Циви",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 1,
+      "wind10": {
+        "mean_speed_ms": 0.9,
+        "wind_from_deg": 203,
+        "resultant_speed_ms": 0.74
+      },
+      "wind80": {
+        "mean_speed_ms": 1.22,
+        "wind_from_deg": 214,
+        "resultant_speed_ms": 0.98
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.83,
+      "surface_gust_max_ms": 8.8,
+      "cloud_pct": 21.5,
+      "cloud_low_pct": 9.17,
+      "radiation_wm2": 322.33,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "fewer than 15 historical multi-flight site-days",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "tsivi",
+      "site_name": "Циви",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 1,
+      "wind10": {
+        "mean_speed_ms": 1.67,
+        "wind_from_deg": 295,
+        "resultant_speed_ms": 1.65
+      },
+      "wind80": {
+        "mean_speed_ms": 2.64,
+        "wind_from_deg": 301,
+        "resultant_speed_ms": 2.63
+      },
+      "wind_component_to_confirmed_windward_slope_ms": 0.71,
+      "surface_gust_max_ms": 7.2,
+      "cloud_pct": 24.0,
+      "cloud_low_pct": 21.83,
+      "radiation_wm2": 213.5,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "fewer than 15 historical multi-flight site-days",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "forecast_lead_days": 1,
       "site": "udzilaurta",
       "site_name": "Удзилаурта",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 2,
       "wind10": {
-        "mean_speed_ms": 1.02,
-        "wind_from_deg": 189,
-        "resultant_speed_ms": 0.98
+        "mean_speed_ms": 0.58,
+        "wind_from_deg": 94,
+        "resultant_speed_ms": 0.52
       },
       "wind80": {
-        "mean_speed_ms": 1.95,
-        "wind_from_deg": 182,
-        "resultant_speed_ms": 1.94
+        "mean_speed_ms": 1.07,
+        "wind_from_deg": 101,
+        "resultant_speed_ms": 1.04
       },
-      "wind_component_to_confirmed_windward_slope_ms": -0.99,
+      "wind_component_to_confirmed_windward_slope_ms": 0.18,
+      "surface_gust_max_ms": 3.4,
+      "cloud_pct": 93.67,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 244.17,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "fewer than 15 historical multi-flight site-days"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "forecast_lead_days": 2,
+      "site": "udzilaurta",
+      "site_name": "Удзилаурта",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 2,
+      "wind10": {
+        "mean_speed_ms": 0.53,
+        "wind_from_deg": 104,
+        "resultant_speed_ms": 0.35
+      },
+      "wind80": {
+        "mean_speed_ms": 1.29,
+        "wind_from_deg": 89,
+        "resultant_speed_ms": 1.22
+      },
+      "wind_component_to_confirmed_windward_slope_ms": 0.08,
+      "surface_gust_max_ms": 3.9,
+      "cloud_pct": 81.17,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 272.5,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "fewer than 15 historical multi-flight site-days",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "forecast_lead_days": 3,
+      "site": "udzilaurta",
+      "site_name": "Удзилаурта",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 2,
+      "wind10": {
+        "mean_speed_ms": 0.46,
+        "wind_from_deg": 157,
+        "resultant_speed_ms": 0.13
+      },
+      "wind80": {
+        "mean_speed_ms": 0.74,
+        "wind_from_deg": 159,
+        "resultant_speed_ms": 0.31
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.32,
+      "surface_gust_max_ms": 4.6,
+      "cloud_pct": 35.5,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 352.17,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "fewer than 15 historical multi-flight site-days",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "forecast_lead_days": 4,
+      "site": "udzilaurta",
+      "site_name": "Удзилаурта",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 2,
+      "wind10": {
+        "mean_speed_ms": 0.98,
+        "wind_from_deg": 198,
+        "resultant_speed_ms": 0.91
+      },
+      "wind80": {
+        "mean_speed_ms": 1.7,
+        "wind_from_deg": 195,
+        "resultant_speed_ms": 1.67
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.98,
       "surface_gust_max_ms": 6.8,
-      "cloud_pct": 80.17,
-      "cloud_low_pct": 8.33,
-      "radiation_wm2": 315.33,
+      "cloud_pct": 76.0,
+      "cloud_low_pct": 13.17,
+      "radiation_wm2": 323.17,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -883,58 +853,87 @@
     },
     {
       "date": "2026-12-29",
-      "forecast_lead_days": 6,
+      "forecast_lead_days": 5,
       "site": "udzilaurta",
       "site_name": "Удзилаурта",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 2,
       "wind10": {
-        "mean_speed_ms": 0.88,
-        "wind_from_deg": 225,
-        "resultant_speed_ms": 0.56
+        "mean_speed_ms": 1.77,
+        "wind_from_deg": 8,
+        "resultant_speed_ms": 1.77
       },
       "wind80": {
-        "mean_speed_ms": 1.61,
-        "wind_from_deg": 204,
-        "resultant_speed_ms": 1.53
+        "mean_speed_ms": 2.94,
+        "wind_from_deg": 12,
+        "resultant_speed_ms": 2.93
       },
-      "wind_component_to_confirmed_windward_slope_ms": -0.81,
+      "wind_component_to_confirmed_windward_slope_ms": 1.71,
       "surface_gust_max_ms": 7.2,
-      "cloud_pct": 98.0,
-      "cloud_low_pct": 89.5,
-      "radiation_wm2": 266.17,
-      "rain_daytime_mm": 0.18,
+      "cloud_pct": 79.67,
+      "cloud_low_pct": 35.0,
+      "radiation_wm2": 280.0,
+      "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
-        "forecast low cloud / potential visibility",
         "fewer than 15 historical multi-flight site-days",
         "D-1 training lead does not match today's lead; score withheld"
       ]
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "udzilaurta",
+      "site_name": "Удзилаурта",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 2,
+      "wind10": {
+        "mean_speed_ms": 0.63,
+        "wind_from_deg": 156,
+        "resultant_speed_ms": 0.17
+      },
+      "wind80": {
+        "mean_speed_ms": 1.32,
+        "wind_from_deg": 159,
+        "resultant_speed_ms": 1.16
+      },
+      "wind_component_to_confirmed_windward_slope_ms": -0.43,
+      "surface_gust_max_ms": 5.9,
+      "cloud_pct": 52.33,
+      "cloud_low_pct": 52.33,
+      "radiation_wm2": 366.67,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "fewer than 15 historical multi-flight site-days",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
       "forecast_lead_days": 1,
       "site": "gudauri",
       "site_name": "Гудаури район",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 32,
       "wind10": {
-        "mean_speed_ms": 0.61,
-        "wind_from_deg": 341,
-        "resultant_speed_ms": 0.42
+        "mean_speed_ms": 0.49,
+        "wind_from_deg": 304,
+        "resultant_speed_ms": 0.44
       },
       "wind80": {
-        "mean_speed_ms": 0.42,
-        "wind_from_deg": 52,
-        "resultant_speed_ms": 0.39
+        "mean_speed_ms": 0.88,
+        "wind_from_deg": 311,
+        "resultant_speed_ms": 0.77
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.7,
-      "cloud_pct": 58.0,
+      "surface_gust_max_ms": 3.8,
+      "cloud_pct": 96.0,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 339.33,
+      "radiation_wm2": 218.83,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": {
         "ridge_signature_rate": {
@@ -965,59 +964,28 @@
       ]
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "forecast_lead_days": 2,
       "site": "gudauri",
       "site_name": "Гудаури район",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 32,
       "wind10": {
-        "mean_speed_ms": 0.51,
-        "wind_from_deg": 289,
-        "resultant_speed_ms": 0.3
-      },
-      "wind80": {
-        "mean_speed_ms": 0.65,
-        "wind_from_deg": 291,
-        "resultant_speed_ms": 0.4
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.7,
-      "cloud_pct": 93.67,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 250.5,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "gudauri",
-      "site_name": "Гудаури район",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 32,
-      "wind10": {
-        "mean_speed_ms": 0.64,
-        "wind_from_deg": 301,
-        "resultant_speed_ms": 0.54
-      },
-      "wind80": {
-        "mean_speed_ms": 0.61,
+        "mean_speed_ms": 0.54,
         "wind_from_deg": 311,
-        "resultant_speed_ms": 0.52
+        "resultant_speed_ms": 0.48
+      },
+      "wind80": {
+        "mean_speed_ms": 0.43,
+        "wind_from_deg": 320,
+        "resultant_speed_ms": 0.43
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.2,
-      "cloud_pct": 65.5,
+      "surface_gust_max_ms": 4.5,
+      "cloud_pct": 86.33,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 315.5,
+      "radiation_wm2": 273.83,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1028,27 +996,27 @@
     },
     {
       "date": "2026-12-27",
-      "forecast_lead_days": 4,
+      "forecast_lead_days": 3,
       "site": "gudauri",
       "site_name": "Гудаури район",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 32,
       "wind10": {
-        "mean_speed_ms": 0.64,
-        "wind_from_deg": 252,
-        "resultant_speed_ms": 0.16
+        "mean_speed_ms": 0.56,
+        "wind_from_deg": 337,
+        "resultant_speed_ms": 0.31
       },
       "wind80": {
-        "mean_speed_ms": 0.49,
-        "wind_from_deg": 233,
-        "resultant_speed_ms": 0.26
+        "mean_speed_ms": 0.55,
+        "wind_from_deg": 2,
+        "resultant_speed_ms": 0.42
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.2,
-      "cloud_pct": 18.83,
+      "surface_gust_max_ms": 4.4,
+      "cloud_pct": 48.0,
       "cloud_low_pct": 0.33,
-      "radiation_wm2": 338.83,
+      "radiation_wm2": 353.67,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1059,27 +1027,27 @@
     },
     {
       "date": "2026-12-28",
-      "forecast_lead_days": 5,
+      "forecast_lead_days": 4,
       "site": "gudauri",
       "site_name": "Гудаури район",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 32,
       "wind10": {
-        "mean_speed_ms": 0.63,
-        "wind_from_deg": 269,
-        "resultant_speed_ms": 0.12
+        "mean_speed_ms": 0.6,
+        "wind_from_deg": 299,
+        "resultant_speed_ms": 0.21
       },
       "wind80": {
-        "mean_speed_ms": 0.42,
-        "wind_from_deg": 195,
-        "resultant_speed_ms": 0.07
+        "mean_speed_ms": 0.64,
+        "wind_from_deg": 348,
+        "resultant_speed_ms": 0.25
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
       "surface_gust_max_ms": 5.6,
-      "cloud_pct": 91.83,
-      "cloud_low_pct": 20.17,
-      "radiation_wm2": 298.83,
+      "cloud_pct": 84.0,
+      "cloud_low_pct": 26.67,
+      "radiation_wm2": 279.83,
       "rain_daytime_mm": 0.21,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1090,27 +1058,27 @@
     },
     {
       "date": "2026-12-29",
-      "forecast_lead_days": 6,
+      "forecast_lead_days": 5,
       "site": "gudauri",
       "site_name": "Гудаури район",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 32,
       "wind10": {
-        "mean_speed_ms": 1.3,
-        "wind_from_deg": 297,
-        "resultant_speed_ms": 1.22
+        "mean_speed_ms": 0.83,
+        "wind_from_deg": 10,
+        "resultant_speed_ms": 0.51
       },
       "wind80": {
-        "mean_speed_ms": 1.98,
-        "wind_from_deg": 291,
-        "resultant_speed_ms": 1.95
+        "mean_speed_ms": 0.75,
+        "wind_from_deg": 11,
+        "resultant_speed_ms": 0.68
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
       "surface_gust_max_ms": 7.4,
-      "cloud_pct": 96.33,
-      "cloud_low_pct": 73.0,
-      "radiation_wm2": 233.0,
+      "cloud_pct": 67.67,
+      "cloud_low_pct": 39.0,
+      "radiation_wm2": 256.33,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1120,28 +1088,59 @@
       ]
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "gudauri",
+      "site_name": "Гудаури район",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 32,
+      "wind10": {
+        "mean_speed_ms": 0.75,
+        "wind_from_deg": 284,
+        "resultant_speed_ms": 0.33
+      },
+      "wind80": {
+        "mean_speed_ms": 0.81,
+        "wind_from_deg": 244,
+        "resultant_speed_ms": 0.67
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 5.9,
+      "cloud_pct": 20.33,
+      "cloud_low_pct": 18.5,
+      "radiation_wm2": 361.83,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
       "forecast_lead_days": 1,
       "site": "tbilisi_sea_area",
       "site_name": "Тбилисское море",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 1.42,
-        "wind_from_deg": 192,
-        "resultant_speed_ms": 1.42
+        "mean_speed_ms": 1.0,
+        "wind_from_deg": 213,
+        "resultant_speed_ms": 0.99
       },
       "wind80": {
-        "mean_speed_ms": 1.82,
-        "wind_from_deg": 186,
-        "resultant_speed_ms": 1.81
+        "mean_speed_ms": 1.04,
+        "wind_from_deg": 208,
+        "resultant_speed_ms": 1.01
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 5.3,
-      "cloud_pct": 55.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 321.0,
+      "surface_gust_max_ms": 4.6,
+      "cloud_pct": 93.33,
+      "cloud_low_pct": 2.0,
+      "radiation_wm2": 198.83,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1151,60 +1150,28 @@
       ]
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "forecast_lead_days": 2,
       "site": "tbilisi_sea_area",
       "site_name": "Тбилисское море",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 1.2,
-        "wind_from_deg": 204,
-        "resultant_speed_ms": 1.19
+        "mean_speed_ms": 0.73,
+        "wind_from_deg": 192,
+        "resultant_speed_ms": 0.73
       },
       "wind80": {
-        "mean_speed_ms": 1.34,
-        "wind_from_deg": 199,
-        "resultant_speed_ms": 1.32
+        "mean_speed_ms": 0.76,
+        "wind_from_deg": 175,
+        "resultant_speed_ms": 0.75
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.9,
-      "cloud_pct": 92.33,
-      "cloud_low_pct": 0.17,
-      "radiation_wm2": 230.33,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "tbilisi_sea_area",
-      "site_name": "Тбилисское море",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.83,
-        "wind_from_deg": 203,
-        "resultant_speed_ms": 0.83
-      },
-      "wind80": {
-        "mean_speed_ms": 0.72,
-        "wind_from_deg": 184,
-        "resultant_speed_ms": 0.7
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.2,
-      "cloud_pct": 52.0,
+      "surface_gust_max_ms": 4.3,
+      "cloud_pct": 61.83,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 299.33,
+      "radiation_wm2": 283.67,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1216,27 +1183,27 @@
     },
     {
       "date": "2026-12-27",
-      "forecast_lead_days": 4,
+      "forecast_lead_days": 3,
       "site": "tbilisi_sea_area",
       "site_name": "Тбилисское море",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.62,
-        "wind_from_deg": 200,
-        "resultant_speed_ms": 0.62
+        "mean_speed_ms": 0.77,
+        "wind_from_deg": 214,
+        "resultant_speed_ms": 0.71
       },
       "wind80": {
-        "mean_speed_ms": 0.47,
-        "wind_from_deg": 172,
-        "resultant_speed_ms": 0.36
+        "mean_speed_ms": 0.7,
+        "wind_from_deg": 233,
+        "resultant_speed_ms": 0.63
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 7.2,
-      "cloud_pct": 66.83,
+      "surface_gust_max_ms": 4.1,
+      "cloud_pct": 24.83,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 275.83,
+      "radiation_wm2": 307.0,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1248,27 +1215,27 @@
     },
     {
       "date": "2026-12-28",
-      "forecast_lead_days": 5,
+      "forecast_lead_days": 4,
       "site": "tbilisi_sea_area",
       "site_name": "Тбилисское море",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.47,
-        "wind_from_deg": 250,
-        "resultant_speed_ms": 0.3
+        "mean_speed_ms": 0.55,
+        "wind_from_deg": 204,
+        "resultant_speed_ms": 0.45
       },
       "wind80": {
-        "mean_speed_ms": 0.63,
-        "wind_from_deg": 294,
-        "resultant_speed_ms": 0.36
+        "mean_speed_ms": 0.62,
+        "wind_from_deg": 216,
+        "resultant_speed_ms": 0.38
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
       "surface_gust_max_ms": 3.3,
-      "cloud_pct": 89.5,
+      "cloud_pct": 68.67,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 218.0,
+      "radiation_wm2": 264.83,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1280,27 +1247,27 @@
     },
     {
       "date": "2026-12-29",
-      "forecast_lead_days": 6,
+      "forecast_lead_days": 5,
       "site": "tbilisi_sea_area",
       "site_name": "Тбилисское море",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 7.41,
-        "wind_from_deg": 311,
-        "resultant_speed_ms": 7.4
+        "mean_speed_ms": 7.09,
+        "wind_from_deg": 318,
+        "resultant_speed_ms": 7.08
       },
       "wind80": {
-        "mean_speed_ms": 11.48,
-        "wind_from_deg": 312,
-        "resultant_speed_ms": 11.47
+        "mean_speed_ms": 10.67,
+        "wind_from_deg": 319,
+        "resultant_speed_ms": 10.66
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
       "surface_gust_max_ms": 17.9,
-      "cloud_pct": 88.33,
-      "cloud_low_pct": 57.33,
-      "radiation_wm2": 208.33,
+      "cloud_pct": 77.67,
+      "cloud_low_pct": 76.0,
+      "radiation_wm2": 284.33,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1312,28 +1279,61 @@
       ]
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "tbilisi_sea_area",
+      "site_name": "Тбилисское море",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 6.37,
+        "wind_from_deg": 306,
+        "resultant_speed_ms": 6.37
+      },
+      "wind80": {
+        "mean_speed_ms": 9.87,
+        "wind_from_deg": 307,
+        "resultant_speed_ms": 9.87
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 16.1,
+      "cloud_pct": 49.5,
+      "cloud_low_pct": 49.17,
+      "radiation_wm2": 256.0,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "forecast gusts: verify slope/ridge turbulence",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
       "forecast_lead_days": 1,
       "site": "sighnaghi_area",
       "site_name": "Сигнахи",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.53,
-        "wind_from_deg": 150,
-        "resultant_speed_ms": 0.5
+        "mean_speed_ms": 0.65,
+        "wind_from_deg": 246,
+        "resultant_speed_ms": 0.57
       },
       "wind80": {
-        "mean_speed_ms": 0.74,
-        "wind_from_deg": 142,
-        "resultant_speed_ms": 0.68
+        "mean_speed_ms": 0.93,
+        "wind_from_deg": 258,
+        "resultant_speed_ms": 0.6
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.6,
-      "cloud_pct": 73.67,
-      "cloud_low_pct": 12.17,
-      "radiation_wm2": 321.83,
+      "surface_gust_max_ms": 3.9,
+      "cloud_pct": 94.67,
+      "cloud_low_pct": 10.33,
+      "radiation_wm2": 258.17,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1343,60 +1343,28 @@
       ]
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "forecast_lead_days": 2,
       "site": "sighnaghi_area",
       "site_name": "Сигнахи",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.78,
-        "wind_from_deg": 225,
-        "resultant_speed_ms": 0.73
+        "mean_speed_ms": 0.95,
+        "wind_from_deg": 219,
+        "resultant_speed_ms": 0.94
       },
       "wind80": {
-        "mean_speed_ms": 1.0,
-        "wind_from_deg": 222,
-        "resultant_speed_ms": 0.79
+        "mean_speed_ms": 1.09,
+        "wind_from_deg": 212,
+        "resultant_speed_ms": 1.07
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.9,
-      "cloud_pct": 72.17,
-      "cloud_low_pct": 3.5,
-      "radiation_wm2": 276.17,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "sighnaghi_area",
-      "site_name": "Сигнахи",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 1.03,
-        "wind_from_deg": 232,
-        "resultant_speed_ms": 1.0
-      },
-      "wind80": {
-        "mean_speed_ms": 1.23,
-        "wind_from_deg": 226,
-        "resultant_speed_ms": 1.12
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.1,
-      "cloud_pct": 74.17,
+      "surface_gust_max_ms": 4.0,
+      "cloud_pct": 70.0,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 265.5,
+      "radiation_wm2": 282.33,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1408,27 +1376,27 @@
     },
     {
       "date": "2026-12-27",
-      "forecast_lead_days": 4,
+      "forecast_lead_days": 3,
       "site": "sighnaghi_area",
       "site_name": "Сигнахи",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.9,
-        "wind_from_deg": 237,
-        "resultant_speed_ms": 0.82
+        "mean_speed_ms": 0.58,
+        "wind_from_deg": 217,
+        "resultant_speed_ms": 0.58
       },
       "wind80": {
-        "mean_speed_ms": 1.04,
-        "wind_from_deg": 240,
-        "resultant_speed_ms": 0.82
+        "mean_speed_ms": 0.73,
+        "wind_from_deg": 218,
+        "resultant_speed_ms": 0.64
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.1,
-      "cloud_pct": 90.0,
+      "surface_gust_max_ms": 3.3,
+      "cloud_pct": 35.67,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 255.5,
+      "radiation_wm2": 313.33,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1440,25 +1408,217 @@
     },
     {
       "date": "2026-12-28",
+      "forecast_lead_days": 4,
+      "site": "sighnaghi_area",
+      "site_name": "Сигнахи",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.38,
+        "wind_from_deg": 283,
+        "resultant_speed_ms": 0.38
+      },
+      "wind80": {
+        "mean_speed_ms": 0.56,
+        "wind_from_deg": 307,
+        "resultant_speed_ms": 0.55
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 3.7,
+      "cloud_pct": 63.5,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 282.33,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-29",
       "forecast_lead_days": 5,
       "site": "sighnaghi_area",
       "site_name": "Сигнахи",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.58,
-        "wind_from_deg": 305,
-        "resultant_speed_ms": 0.55
+        "mean_speed_ms": 0.39,
+        "wind_from_deg": 72,
+        "resultant_speed_ms": 0.21
       },
       "wind80": {
-        "mean_speed_ms": 1.04,
-        "wind_from_deg": 328,
-        "resultant_speed_ms": 1.04
+        "mean_speed_ms": 0.49,
+        "wind_from_deg": 70,
+        "resultant_speed_ms": 0.33
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.7,
-      "cloud_pct": 70.5,
+      "surface_gust_max_ms": 11.0,
+      "cloud_pct": 81.33,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 243.83,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "forecast gusts: verify slope/ridge turbulence",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "sighnaghi_area",
+      "site_name": "Сигнахи",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 1.38,
+        "wind_from_deg": 328,
+        "resultant_speed_ms": 1.35
+      },
+      "wind80": {
+        "mean_speed_ms": 2.1,
+        "wind_from_deg": 324,
+        "resultant_speed_ms": 2.06
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 6.2,
+      "cloud_pct": 26.0,
+      "cloud_low_pct": 24.67,
+      "radiation_wm2": 302.5,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "forecast_lead_days": 1,
+      "site": "kazaniani_area",
+      "site_name": "Казаниани",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.81,
+        "wind_from_deg": 186,
+        "resultant_speed_ms": 0.75
+      },
+      "wind80": {
+        "mean_speed_ms": 0.86,
+        "wind_from_deg": 169,
+        "resultant_speed_ms": 0.61
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 4.6,
+      "cloud_pct": 90.67,
+      "cloud_low_pct": 1.67,
+      "radiation_wm2": 220.5,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "no historical calibration at this site"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "forecast_lead_days": 2,
+      "site": "kazaniani_area",
+      "site_name": "Казаниани",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.84,
+        "wind_from_deg": 187,
+        "resultant_speed_ms": 0.82
+      },
+      "wind80": {
+        "mean_speed_ms": 0.91,
+        "wind_from_deg": 176,
+        "resultant_speed_ms": 0.88
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 4.4,
+      "cloud_pct": 70.67,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 273.5,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "forecast_lead_days": 3,
+      "site": "kazaniani_area",
+      "site_name": "Казаниани",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.92,
+        "wind_from_deg": 217,
+        "resultant_speed_ms": 0.87
+      },
+      "wind80": {
+        "mean_speed_ms": 1.06,
+        "wind_from_deg": 223,
+        "resultant_speed_ms": 0.96
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 4.2,
+      "cloud_pct": 27.67,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 318.17,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "forecast_lead_days": 4,
+      "site": "kazaniani_area",
+      "site_name": "Казаниани",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.6,
+        "wind_from_deg": 221,
+        "resultant_speed_ms": 0.46
+      },
+      "wind80": {
+        "mean_speed_ms": 0.71,
+        "wind_from_deg": 232,
+        "resultant_speed_ms": 0.45
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 3.4,
+      "cloud_pct": 62.17,
       "cloud_low_pct": 0.0,
       "radiation_wm2": 267.67,
       "rain_daytime_mm": 0,
@@ -1472,219 +1632,27 @@
     },
     {
       "date": "2026-12-29",
-      "forecast_lead_days": 6,
-      "site": "sighnaghi_area",
-      "site_name": "Сигнахи",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 3.27,
-        "wind_from_deg": 277,
-        "resultant_speed_ms": 3.23
-      },
-      "wind80": {
-        "mean_speed_ms": 4.77,
-        "wind_from_deg": 283,
-        "resultant_speed_ms": 4.76
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 11.0,
-      "cloud_pct": 76.33,
-      "cloud_low_pct": 9.17,
-      "radiation_wm2": 185.0,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "forecast gusts: verify slope/ridge turbulence",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "forecast_lead_days": 1,
-      "site": "kazaniani_area",
-      "site_name": "Казаниани",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 1.26,
-        "wind_from_deg": 164,
-        "resultant_speed_ms": 1.23
-      },
-      "wind80": {
-        "mean_speed_ms": 1.49,
-        "wind_from_deg": 155,
-        "resultant_speed_ms": 1.47
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 5.2,
-      "cloud_pct": 61.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 321.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "forecast_lead_days": 2,
-      "site": "kazaniani_area",
-      "site_name": "Казаниани",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 1.18,
-        "wind_from_deg": 165,
-        "resultant_speed_ms": 1.04
-      },
-      "wind80": {
-        "mean_speed_ms": 1.4,
-        "wind_from_deg": 154,
-        "resultant_speed_ms": 1.19
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.9,
-      "cloud_pct": 88.83,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 255.67,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "kazaniani_area",
-      "site_name": "Казаниани",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.76,
-        "wind_from_deg": 193,
-        "resultant_speed_ms": 0.72
-      },
-      "wind80": {
-        "mean_speed_ms": 0.64,
-        "wind_from_deg": 184,
-        "resultant_speed_ms": 0.62
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.0,
-      "cloud_pct": 68.5,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 277.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "forecast_lead_days": 4,
-      "site": "kazaniani_area",
-      "site_name": "Казаниани",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.8,
-        "wind_from_deg": 212,
-        "resultant_speed_ms": 0.7
-      },
-      "wind80": {
-        "mean_speed_ms": 0.73,
-        "wind_from_deg": 210,
-        "resultant_speed_ms": 0.56
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 5.6,
-      "cloud_pct": 76.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 271.17,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-28",
       "forecast_lead_days": 5,
       "site": "kazaniani_area",
       "site_name": "Казаниани",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.64,
-        "wind_from_deg": 281,
-        "resultant_speed_ms": 0.26
+        "mean_speed_ms": 3.14,
+        "wind_from_deg": 307,
+        "resultant_speed_ms": 3.12
       },
       "wind80": {
-        "mean_speed_ms": 0.85,
-        "wind_from_deg": 307,
-        "resultant_speed_ms": 0.38
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.4,
-      "cloud_pct": 86.83,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 241.5,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "forecast_lead_days": 6,
-      "site": "kazaniani_area",
-      "site_name": "Казаниани",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 5.21,
-        "wind_from_deg": 303,
-        "resultant_speed_ms": 5.2
-      },
-      "wind80": {
-        "mean_speed_ms": 8.17,
-        "wind_from_deg": 307,
-        "resultant_speed_ms": 8.15
+        "mean_speed_ms": 4.82,
+        "wind_from_deg": 313,
+        "resultant_speed_ms": 4.8
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
       "surface_gust_max_ms": 14.5,
-      "cloud_pct": 96.83,
-      "cloud_low_pct": 56.5,
-      "radiation_wm2": 220.5,
+      "cloud_pct": 33.0,
+      "cloud_low_pct": 30.33,
+      "radiation_wm2": 283.83,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1696,220 +1664,61 @@
       ]
     },
     {
-      "date": "2026-12-24",
-      "forecast_lead_days": 1,
-      "site": "rustavi",
-      "site_name": "Рустави",
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "kazaniani_area",
+      "site_name": "Казаниани",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.5,
-        "wind_from_deg": 132,
-        "resultant_speed_ms": 0.47
+        "mean_speed_ms": 3.96,
+        "wind_from_deg": 297,
+        "resultant_speed_ms": 3.95
       },
       "wind80": {
-        "mean_speed_ms": 0.65,
-        "wind_from_deg": 125,
-        "resultant_speed_ms": 0.59
+        "mean_speed_ms": 5.87,
+        "wind_from_deg": 302,
+        "resultant_speed_ms": 5.86
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.5,
-      "cloud_pct": 57.33,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 309.5,
+      "surface_gust_max_ms": 12.4,
+      "cloud_pct": 65.17,
+      "cloud_low_pct": 65.67,
+      "radiation_wm2": 237.5,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
         "exact takeoff or ridge face unverified",
         "check local airspace/access",
-        "no historical calibration at this site"
+        "forecast gusts: verify slope/ridge turbulence",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
       ]
     },
     {
       "date": "2026-12-25",
-      "forecast_lead_days": 2,
+      "forecast_lead_days": 1,
       "site": "rustavi",
       "site_name": "Рустави",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.32,
-        "wind_from_deg": 191,
-        "resultant_speed_ms": 0.08
-      },
-      "wind80": {
-        "mean_speed_ms": 0.49,
-        "wind_from_deg": 264,
-        "resultant_speed_ms": 0.34
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.1,
-      "cloud_pct": 89.33,
-      "cloud_low_pct": 5.33,
-      "radiation_wm2": 238.17,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "rustavi",
-      "site_name": "Рустави",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.47,
-        "wind_from_deg": 137,
-        "resultant_speed_ms": 0.44
-      },
-      "wind80": {
-        "mean_speed_ms": 0.45,
-        "wind_from_deg": 160,
-        "resultant_speed_ms": 0.43
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.4,
-      "cloud_pct": 43.5,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 301.33,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "forecast_lead_days": 4,
-      "site": "rustavi",
-      "site_name": "Рустави",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.65,
-        "wind_from_deg": 147,
-        "resultant_speed_ms": 0.58
-      },
-      "wind80": {
-        "mean_speed_ms": 0.73,
-        "wind_from_deg": 158,
-        "resultant_speed_ms": 0.61
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 5.0,
-      "cloud_pct": 70.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 230.5,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "forecast_lead_days": 5,
-      "site": "rustavi",
-      "site_name": "Рустави",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
         "mean_speed_ms": 0.33,
-        "wind_from_deg": 216,
-        "resultant_speed_ms": 0.14
+        "wind_from_deg": 42,
+        "resultant_speed_ms": 0.27
       },
       "wind80": {
-        "mean_speed_ms": 0.6,
-        "wind_from_deg": 259,
-        "resultant_speed_ms": 0.51
+        "mean_speed_ms": 0.46,
+        "wind_from_deg": 354,
+        "resultant_speed_ms": 0.46
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.7,
-      "cloud_pct": 96.67,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 182.17,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "forecast_lead_days": 6,
-      "site": "rustavi",
-      "site_name": "Рустави",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 4.41,
-        "wind_from_deg": 344,
-        "resultant_speed_ms": 4.39
-      },
-      "wind80": {
-        "mean_speed_ms": 7.2,
-        "wind_from_deg": 339,
-        "resultant_speed_ms": 7.19
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 12.6,
-      "cloud_pct": 90.67,
-      "cloud_low_pct": 4.17,
-      "radiation_wm2": 265.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "forecast gusts: verify slope/ridge turbulence",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "forecast_lead_days": 1,
-      "site": "medvezhiy",
-      "site_name": "Медвежий",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.57,
-        "wind_from_deg": 136,
-        "resultant_speed_ms": 0.48
-      },
-      "wind80": {
-        "mean_speed_ms": 1.21,
-        "wind_from_deg": 122,
-        "resultant_speed_ms": 1.17
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.3,
-      "cloud_pct": 71.67,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 321.5,
+      "surface_gust_max_ms": 3.0,
+      "cloud_pct": 99.0,
+      "cloud_low_pct": 18.5,
+      "radiation_wm2": 176.33,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1919,60 +1728,28 @@
       ]
     },
     {
-      "date": "2026-12-25",
-      "forecast_lead_days": 2,
-      "site": "medvezhiy",
-      "site_name": "Медвежий",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.53,
-        "wind_from_deg": 106,
-        "resultant_speed_ms": 0.43
-      },
-      "wind80": {
-        "mean_speed_ms": 1.05,
-        "wind_from_deg": 113,
-        "resultant_speed_ms": 0.99
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.6,
-      "cloud_pct": 90.33,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 261.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
       "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "medvezhiy",
-      "site_name": "Медвежий",
+      "forecast_lead_days": 2,
+      "site": "rustavi",
+      "site_name": "Рустави",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.62,
-        "wind_from_deg": 79,
-        "resultant_speed_ms": 0.49
+        "mean_speed_ms": 0.52,
+        "wind_from_deg": 135,
+        "resultant_speed_ms": 0.45
       },
       "wind80": {
-        "mean_speed_ms": 1.43,
-        "wind_from_deg": 74,
-        "resultant_speed_ms": 1.31
+        "mean_speed_ms": 0.59,
+        "wind_from_deg": 153,
+        "resultant_speed_ms": 0.54
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.1,
-      "cloud_pct": 85.0,
+      "surface_gust_max_ms": 3.4,
+      "cloud_pct": 54.67,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 258.83,
+      "radiation_wm2": 294.17,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -1984,27 +1761,27 @@
     },
     {
       "date": "2026-12-27",
-      "forecast_lead_days": 4,
-      "site": "medvezhiy",
-      "site_name": "Медвежий",
+      "forecast_lead_days": 3,
+      "site": "rustavi",
+      "site_name": "Рустави",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.85,
-        "wind_from_deg": 200,
-        "resultant_speed_ms": 0.85
+        "mean_speed_ms": 0.53,
+        "wind_from_deg": 129,
+        "resultant_speed_ms": 0.37
       },
       "wind80": {
-        "mean_speed_ms": 1.93,
-        "wind_from_deg": 197,
-        "resultant_speed_ms": 1.92
+        "mean_speed_ms": 0.7,
+        "wind_from_deg": 152,
+        "resultant_speed_ms": 0.49
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 6.9,
-      "cloud_pct": 53.17,
-      "cloud_low_pct": 1.33,
-      "radiation_wm2": 322.83,
+      "surface_gust_max_ms": 3.4,
+      "cloud_pct": 50.17,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 304.5,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2016,27 +1793,27 @@
     },
     {
       "date": "2026-12-28",
-      "forecast_lead_days": 5,
-      "site": "medvezhiy",
-      "site_name": "Медвежий",
+      "forecast_lead_days": 4,
+      "site": "rustavi",
+      "site_name": "Рустави",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 1.02,
-        "wind_from_deg": 189,
-        "resultant_speed_ms": 0.98
+        "mean_speed_ms": 0.28,
+        "wind_from_deg": 144,
+        "resultant_speed_ms": 0.14
       },
       "wind80": {
-        "mean_speed_ms": 1.95,
-        "wind_from_deg": 182,
-        "resultant_speed_ms": 1.94
+        "mean_speed_ms": 0.31,
+        "wind_from_deg": 256,
+        "resultant_speed_ms": 0.2
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 6.8,
-      "cloud_pct": 80.17,
-      "cloud_low_pct": 8.33,
-      "radiation_wm2": 315.33,
+      "surface_gust_max_ms": 3.7,
+      "cloud_pct": 90.5,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 240.67,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2048,60 +1825,284 @@
     },
     {
       "date": "2026-12-29",
-      "forecast_lead_days": 6,
-      "site": "medvezhiy",
-      "site_name": "Медвежий",
+      "forecast_lead_days": 5,
+      "site": "rustavi",
+      "site_name": "Рустави",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.88,
-        "wind_from_deg": 225,
-        "resultant_speed_ms": 0.56
+        "mean_speed_ms": 2.18,
+        "wind_from_deg": 330,
+        "resultant_speed_ms": 2.07
       },
       "wind80": {
-        "mean_speed_ms": 1.61,
-        "wind_from_deg": 204,
-        "resultant_speed_ms": 1.53
+        "mean_speed_ms": 3.25,
+        "wind_from_deg": 328,
+        "resultant_speed_ms": 3.18
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 7.2,
-      "cloud_pct": 98.0,
-      "cloud_low_pct": 89.5,
-      "radiation_wm2": 266.17,
-      "rain_daytime_mm": 0.18,
+      "surface_gust_max_ms": 12.6,
+      "cloud_pct": 15.17,
+      "cloud_low_pct": 6.0,
+      "radiation_wm2": 314.33,
+      "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
         "exact takeoff or ridge face unverified",
         "check local airspace/access",
-        "forecast low cloud / potential visibility",
+        "forecast gusts: verify slope/ridge turbulence",
         "no historical calibration at this site",
         "D-1 training lead does not match today's lead; score withheld"
       ]
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "rustavi",
+      "site_name": "Рустави",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 4.26,
+        "wind_from_deg": 352,
+        "resultant_speed_ms": 4.23
+      },
+      "wind80": {
+        "mean_speed_ms": 6.66,
+        "wind_from_deg": 349,
+        "resultant_speed_ms": 6.63
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 11.3,
+      "cloud_pct": 4.67,
+      "cloud_low_pct": 4.5,
+      "radiation_wm2": 319.83,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "forecast gusts: verify slope/ridge turbulence",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "forecast_lead_days": 1,
+      "site": "medvezhiy",
+      "site_name": "Медвежий",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.58,
+        "wind_from_deg": 94,
+        "resultant_speed_ms": 0.52
+      },
+      "wind80": {
+        "mean_speed_ms": 1.07,
+        "wind_from_deg": 101,
+        "resultant_speed_ms": 1.04
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 3.4,
+      "cloud_pct": 93.67,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 244.17,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "no historical calibration at this site"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "forecast_lead_days": 2,
+      "site": "medvezhiy",
+      "site_name": "Медвежий",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.53,
+        "wind_from_deg": 104,
+        "resultant_speed_ms": 0.35
+      },
+      "wind80": {
+        "mean_speed_ms": 1.29,
+        "wind_from_deg": 89,
+        "resultant_speed_ms": 1.22
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 3.9,
+      "cloud_pct": 81.17,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 272.5,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "forecast_lead_days": 3,
+      "site": "medvezhiy",
+      "site_name": "Медвежий",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.46,
+        "wind_from_deg": 157,
+        "resultant_speed_ms": 0.13
+      },
+      "wind80": {
+        "mean_speed_ms": 0.74,
+        "wind_from_deg": 159,
+        "resultant_speed_ms": 0.31
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 4.6,
+      "cloud_pct": 35.5,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 352.17,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "forecast_lead_days": 4,
+      "site": "medvezhiy",
+      "site_name": "Медвежий",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.98,
+        "wind_from_deg": 198,
+        "resultant_speed_ms": 0.91
+      },
+      "wind80": {
+        "mean_speed_ms": 1.7,
+        "wind_from_deg": 195,
+        "resultant_speed_ms": 1.67
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 6.8,
+      "cloud_pct": 76.0,
+      "cloud_low_pct": 13.17,
+      "radiation_wm2": 323.17,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "forecast_lead_days": 5,
+      "site": "medvezhiy",
+      "site_name": "Медвежий",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 1.77,
+        "wind_from_deg": 8,
+        "resultant_speed_ms": 1.77
+      },
+      "wind80": {
+        "mean_speed_ms": 2.94,
+        "wind_from_deg": 12,
+        "resultant_speed_ms": 2.93
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 7.2,
+      "cloud_pct": 79.67,
+      "cloud_low_pct": 35.0,
+      "radiation_wm2": 280.0,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "medvezhiy",
+      "site_name": "Медвежий",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.63,
+        "wind_from_deg": 156,
+        "resultant_speed_ms": 0.17
+      },
+      "wind80": {
+        "mean_speed_ms": 1.32,
+        "wind_from_deg": 159,
+        "resultant_speed_ms": 1.16
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 5.9,
+      "cloud_pct": 52.33,
+      "cloud_low_pct": 52.33,
+      "radiation_wm2": 366.67,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
       "forecast_lead_days": 1,
       "site": "sagarejo",
       "site_name": "Сагареджо",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 2,
       "wind10": {
-        "mean_speed_ms": 1.26,
-        "wind_from_deg": 164,
-        "resultant_speed_ms": 1.23
+        "mean_speed_ms": 0.81,
+        "wind_from_deg": 186,
+        "resultant_speed_ms": 0.75
       },
       "wind80": {
-        "mean_speed_ms": 1.49,
-        "wind_from_deg": 155,
-        "resultant_speed_ms": 1.47
+        "mean_speed_ms": 0.86,
+        "wind_from_deg": 169,
+        "resultant_speed_ms": 0.61
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 5.2,
-      "cloud_pct": 61.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 321.83,
+      "surface_gust_max_ms": 4.6,
+      "cloud_pct": 90.67,
+      "cloud_low_pct": 1.67,
+      "radiation_wm2": 220.5,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2111,60 +2112,28 @@
       ]
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "forecast_lead_days": 2,
       "site": "sagarejo",
       "site_name": "Сагареджо",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 2,
       "wind10": {
-        "mean_speed_ms": 1.18,
-        "wind_from_deg": 165,
-        "resultant_speed_ms": 1.04
+        "mean_speed_ms": 0.84,
+        "wind_from_deg": 187,
+        "resultant_speed_ms": 0.82
       },
       "wind80": {
-        "mean_speed_ms": 1.4,
-        "wind_from_deg": 154,
-        "resultant_speed_ms": 1.19
+        "mean_speed_ms": 0.91,
+        "wind_from_deg": 176,
+        "resultant_speed_ms": 0.88
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.9,
-      "cloud_pct": 88.83,
+      "surface_gust_max_ms": 4.4,
+      "cloud_pct": 70.67,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 255.67,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "fewer than 15 historical multi-flight site-days",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "sagarejo",
-      "site_name": "Сагареджо",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 2,
-      "wind10": {
-        "mean_speed_ms": 0.76,
-        "wind_from_deg": 193,
-        "resultant_speed_ms": 0.72
-      },
-      "wind80": {
-        "mean_speed_ms": 0.64,
-        "wind_from_deg": 184,
-        "resultant_speed_ms": 0.62
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.0,
-      "cloud_pct": 68.5,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 277.83,
+      "radiation_wm2": 273.5,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2176,27 +2145,27 @@
     },
     {
       "date": "2026-12-27",
-      "forecast_lead_days": 4,
+      "forecast_lead_days": 3,
       "site": "sagarejo",
       "site_name": "Сагареджо",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 2,
       "wind10": {
-        "mean_speed_ms": 0.8,
-        "wind_from_deg": 212,
-        "resultant_speed_ms": 0.7
+        "mean_speed_ms": 0.92,
+        "wind_from_deg": 217,
+        "resultant_speed_ms": 0.87
       },
       "wind80": {
-        "mean_speed_ms": 0.73,
-        "wind_from_deg": 210,
-        "resultant_speed_ms": 0.56
+        "mean_speed_ms": 1.06,
+        "wind_from_deg": 223,
+        "resultant_speed_ms": 0.96
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 5.6,
-      "cloud_pct": 76.0,
+      "surface_gust_max_ms": 4.2,
+      "cloud_pct": 27.67,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 271.17,
+      "radiation_wm2": 318.17,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2208,27 +2177,27 @@
     },
     {
       "date": "2026-12-28",
-      "forecast_lead_days": 5,
+      "forecast_lead_days": 4,
       "site": "sagarejo",
       "site_name": "Сагареджо",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 2,
       "wind10": {
-        "mean_speed_ms": 0.64,
-        "wind_from_deg": 281,
-        "resultant_speed_ms": 0.26
+        "mean_speed_ms": 0.6,
+        "wind_from_deg": 221,
+        "resultant_speed_ms": 0.46
       },
       "wind80": {
-        "mean_speed_ms": 0.85,
-        "wind_from_deg": 307,
-        "resultant_speed_ms": 0.38
+        "mean_speed_ms": 0.71,
+        "wind_from_deg": 232,
+        "resultant_speed_ms": 0.45
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
       "surface_gust_max_ms": 3.4,
-      "cloud_pct": 86.83,
+      "cloud_pct": 62.17,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 241.5,
+      "radiation_wm2": 267.67,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2240,27 +2209,27 @@
     },
     {
       "date": "2026-12-29",
-      "forecast_lead_days": 6,
+      "forecast_lead_days": 5,
       "site": "sagarejo",
       "site_name": "Сагареджо",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 2,
       "wind10": {
-        "mean_speed_ms": 5.21,
-        "wind_from_deg": 303,
-        "resultant_speed_ms": 5.2
+        "mean_speed_ms": 3.14,
+        "wind_from_deg": 307,
+        "resultant_speed_ms": 3.12
       },
       "wind80": {
-        "mean_speed_ms": 8.17,
-        "wind_from_deg": 307,
-        "resultant_speed_ms": 8.15
+        "mean_speed_ms": 4.82,
+        "wind_from_deg": 313,
+        "resultant_speed_ms": 4.8
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
       "surface_gust_max_ms": 14.5,
-      "cloud_pct": 96.83,
-      "cloud_low_pct": 56.5,
-      "radiation_wm2": 220.5,
+      "cloud_pct": 33.0,
+      "cloud_low_pct": 30.33,
+      "radiation_wm2": 283.83,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2272,28 +2241,61 @@
       ]
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "sagarejo",
+      "site_name": "Сагареджо",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 2,
+      "wind10": {
+        "mean_speed_ms": 3.96,
+        "wind_from_deg": 297,
+        "resultant_speed_ms": 3.95
+      },
+      "wind80": {
+        "mean_speed_ms": 5.87,
+        "wind_from_deg": 302,
+        "resultant_speed_ms": 5.86
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 12.4,
+      "cloud_pct": 65.17,
+      "cloud_low_pct": 65.67,
+      "radiation_wm2": 237.5,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "forecast gusts: verify slope/ridge turbulence",
+        "fewer than 15 historical multi-flight site-days",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
       "forecast_lead_days": 1,
       "site": "kaspi",
       "site_name": "Каспи",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 3.35,
-        "wind_from_deg": 98,
-        "resultant_speed_ms": 3.32
+        "mean_speed_ms": 3.51,
+        "wind_from_deg": 87,
+        "resultant_speed_ms": 3.49
       },
       "wind80": {
-        "mean_speed_ms": 5.08,
-        "wind_from_deg": 103,
-        "resultant_speed_ms": 5.06
+        "mean_speed_ms": 5.3,
+        "wind_from_deg": 91,
+        "resultant_speed_ms": 5.28
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 8.6,
-      "cloud_pct": 57.5,
+      "surface_gust_max_ms": 8.3,
+      "cloud_pct": 98.0,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 318.0,
+      "radiation_wm2": 169.0,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2303,60 +2305,28 @@
       ]
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "forecast_lead_days": 2,
       "site": "kaspi",
       "site_name": "Каспи",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 3.55,
-        "wind_from_deg": 87,
-        "resultant_speed_ms": 3.5
+        "mean_speed_ms": 2.93,
+        "wind_from_deg": 92,
+        "resultant_speed_ms": 2.92
       },
       "wind80": {
-        "mean_speed_ms": 6.0,
-        "wind_from_deg": 96,
-        "resultant_speed_ms": 6.0
+        "mean_speed_ms": 4.58,
+        "wind_from_deg": 94,
+        "resultant_speed_ms": 4.57
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 9.3,
-      "cloud_pct": 94.0,
+      "surface_gust_max_ms": 7.1,
+      "cloud_pct": 68.33,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 196.0,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "kaspi",
-      "site_name": "Каспи",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 2.5,
-        "wind_from_deg": 95,
-        "resultant_speed_ms": 2.48
-      },
-      "wind80": {
-        "mean_speed_ms": 4.04,
-        "wind_from_deg": 98,
-        "resultant_speed_ms": 4.03
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 6.1,
-      "cloud_pct": 44.67,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 304.67,
+      "radiation_wm2": 283.33,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2368,59 +2338,59 @@
     },
     {
       "date": "2026-12-27",
-      "forecast_lead_days": 4,
+      "forecast_lead_days": 3,
       "site": "kaspi",
       "site_name": "Каспи",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 1.43,
-        "wind_from_deg": 95,
-        "resultant_speed_ms": 1.39
+        "mean_speed_ms": 0.52,
+        "wind_from_deg": 123,
+        "resultant_speed_ms": 0.46
       },
       "wind80": {
-        "mean_speed_ms": 2.15,
-        "wind_from_deg": 91,
-        "resultant_speed_ms": 2.15
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 5.2,
-      "cloud_pct": 52.17,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 279.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "forecast_lead_days": 5,
-      "site": "kaspi",
-      "site_name": "Каспи",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.88,
-        "wind_from_deg": 106,
-        "resultant_speed_ms": 0.74
-      },
-      "wind80": {
-        "mean_speed_ms": 1.7,
-        "wind_from_deg": 97,
-        "resultant_speed_ms": 1.64
+        "mean_speed_ms": 0.66,
+        "wind_from_deg": 90,
+        "resultant_speed_ms": 0.63
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
       "surface_gust_max_ms": 3.4,
-      "cloud_pct": 70.17,
+      "cloud_pct": 28.83,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 222.33,
+      "radiation_wm2": 317.33,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "forecast_lead_days": 4,
+      "site": "kaspi",
+      "site_name": "Каспи",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 1.44,
+        "wind_from_deg": 98,
+        "resultant_speed_ms": 1.37
+      },
+      "wind80": {
+        "mean_speed_ms": 2.31,
+        "wind_from_deg": 97,
+        "resultant_speed_ms": 2.29
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 3.4,
+      "cloud_pct": 84.17,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 220.83,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2432,27 +2402,61 @@
     },
     {
       "date": "2026-12-29",
+      "forecast_lead_days": 5,
+      "site": "kaspi",
+      "site_name": "Каспи",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 7.53,
+        "wind_from_deg": 286,
+        "resultant_speed_ms": 7.52
+      },
+      "wind80": {
+        "mean_speed_ms": 11.16,
+        "wind_from_deg": 288,
+        "resultant_speed_ms": 11.15
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 18.2,
+      "cloud_pct": 98.17,
+      "cloud_low_pct": 94.67,
+      "radiation_wm2": 206.17,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "forecast low cloud / potential visibility",
+        "forecast gusts: verify slope/ridge turbulence",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-30",
       "forecast_lead_days": 6,
       "site": "kaspi",
       "site_name": "Каспи",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 6.98,
-        "wind_from_deg": 282,
-        "resultant_speed_ms": 6.98
+        "mean_speed_ms": 6.93,
+        "wind_from_deg": 286,
+        "resultant_speed_ms": 6.93
       },
       "wind80": {
-        "mean_speed_ms": 10.59,
-        "wind_from_deg": 285,
-        "resultant_speed_ms": 10.59
+        "mean_speed_ms": 10.66,
+        "wind_from_deg": 286,
+        "resultant_speed_ms": 10.66
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 18.2,
-      "cloud_pct": 92.5,
-      "cloud_low_pct": 53.33,
-      "radiation_wm2": 220.0,
+      "surface_gust_max_ms": 17.3,
+      "cloud_pct": 73.0,
+      "cloud_low_pct": 72.83,
+      "radiation_wm2": 218.0,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2464,28 +2468,28 @@
       ]
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "forecast_lead_days": 1,
       "site": "kaspi_2",
       "site_name": "Каспи 2",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 3.35,
-        "wind_from_deg": 98,
-        "resultant_speed_ms": 3.32
+        "mean_speed_ms": 3.51,
+        "wind_from_deg": 87,
+        "resultant_speed_ms": 3.49
       },
       "wind80": {
-        "mean_speed_ms": 5.08,
-        "wind_from_deg": 103,
-        "resultant_speed_ms": 5.06
+        "mean_speed_ms": 5.3,
+        "wind_from_deg": 91,
+        "resultant_speed_ms": 5.28
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 8.6,
-      "cloud_pct": 57.5,
+      "surface_gust_max_ms": 8.3,
+      "cloud_pct": 98.0,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 318.0,
+      "radiation_wm2": 169.0,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2495,60 +2499,28 @@
       ]
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "forecast_lead_days": 2,
       "site": "kaspi_2",
       "site_name": "Каспи 2",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 3.55,
-        "wind_from_deg": 87,
-        "resultant_speed_ms": 3.5
+        "mean_speed_ms": 2.93,
+        "wind_from_deg": 92,
+        "resultant_speed_ms": 2.92
       },
       "wind80": {
-        "mean_speed_ms": 6.0,
-        "wind_from_deg": 96,
-        "resultant_speed_ms": 6.0
+        "mean_speed_ms": 4.58,
+        "wind_from_deg": 94,
+        "resultant_speed_ms": 4.57
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 9.3,
-      "cloud_pct": 94.0,
+      "surface_gust_max_ms": 7.1,
+      "cloud_pct": 68.33,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 196.0,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "kaspi_2",
-      "site_name": "Каспи 2",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 2.5,
-        "wind_from_deg": 95,
-        "resultant_speed_ms": 2.48
-      },
-      "wind80": {
-        "mean_speed_ms": 4.04,
-        "wind_from_deg": 98,
-        "resultant_speed_ms": 4.03
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 6.1,
-      "cloud_pct": 44.67,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 304.67,
+      "radiation_wm2": 283.33,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2560,59 +2532,59 @@
     },
     {
       "date": "2026-12-27",
-      "forecast_lead_days": 4,
+      "forecast_lead_days": 3,
       "site": "kaspi_2",
       "site_name": "Каспи 2",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 1.43,
-        "wind_from_deg": 95,
-        "resultant_speed_ms": 1.39
+        "mean_speed_ms": 0.52,
+        "wind_from_deg": 123,
+        "resultant_speed_ms": 0.46
       },
       "wind80": {
-        "mean_speed_ms": 2.15,
-        "wind_from_deg": 91,
-        "resultant_speed_ms": 2.15
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 5.2,
-      "cloud_pct": 52.17,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 279.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "exact takeoff or ridge face unverified",
-        "check local airspace/access",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "forecast_lead_days": 5,
-      "site": "kaspi_2",
-      "site_name": "Каспи 2",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.88,
-        "wind_from_deg": 106,
-        "resultant_speed_ms": 0.74
-      },
-      "wind80": {
-        "mean_speed_ms": 1.7,
-        "wind_from_deg": 97,
-        "resultant_speed_ms": 1.64
+        "mean_speed_ms": 0.66,
+        "wind_from_deg": 90,
+        "resultant_speed_ms": 0.63
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
       "surface_gust_max_ms": 3.4,
-      "cloud_pct": 70.17,
+      "cloud_pct": 28.83,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 222.33,
+      "radiation_wm2": 317.33,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "forecast_lead_days": 4,
+      "site": "kaspi_2",
+      "site_name": "Каспи 2",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 1.44,
+        "wind_from_deg": 98,
+        "resultant_speed_ms": 1.37
+      },
+      "wind80": {
+        "mean_speed_ms": 2.31,
+        "wind_from_deg": 97,
+        "resultant_speed_ms": 2.29
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 3.4,
+      "cloud_pct": 84.17,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 220.83,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2624,27 +2596,61 @@
     },
     {
       "date": "2026-12-29",
+      "forecast_lead_days": 5,
+      "site": "kaspi_2",
+      "site_name": "Каспи 2",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 7.53,
+        "wind_from_deg": 286,
+        "resultant_speed_ms": 7.52
+      },
+      "wind80": {
+        "mean_speed_ms": 11.16,
+        "wind_from_deg": 288,
+        "resultant_speed_ms": 11.15
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 18.2,
+      "cloud_pct": 98.17,
+      "cloud_low_pct": 94.67,
+      "radiation_wm2": 206.17,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "exact takeoff or ridge face unverified",
+        "check local airspace/access",
+        "forecast low cloud / potential visibility",
+        "forecast gusts: verify slope/ridge turbulence",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-30",
       "forecast_lead_days": 6,
       "site": "kaspi_2",
       "site_name": "Каспи 2",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 6.98,
-        "wind_from_deg": 282,
-        "resultant_speed_ms": 6.98
+        "mean_speed_ms": 6.93,
+        "wind_from_deg": 286,
+        "resultant_speed_ms": 6.93
       },
       "wind80": {
-        "mean_speed_ms": 10.59,
-        "wind_from_deg": 285,
-        "resultant_speed_ms": 10.59
+        "mean_speed_ms": 10.66,
+        "wind_from_deg": 286,
+        "resultant_speed_ms": 10.66
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 18.2,
-      "cloud_pct": 92.5,
-      "cloud_low_pct": 53.33,
-      "radiation_wm2": 220.0,
+      "surface_gust_max_ms": 17.3,
+      "cloud_pct": 73.0,
+      "cloud_low_pct": 72.83,
+      "radiation_wm2": 218.0,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2656,28 +2662,28 @@
       ]
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "forecast_lead_days": 1,
       "site": "scout_mtskheta_west_NW_19_49",
       "site_name": "К западу от Мцхеты NW",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 2.18,
-        "wind_from_deg": 151,
-        "resultant_speed_ms": 2.17
+        "mean_speed_ms": 1.83,
+        "wind_from_deg": 153,
+        "resultant_speed_ms": 1.83
       },
       "wind80": {
-        "mean_speed_ms": 2.94,
-        "wind_from_deg": 154,
-        "resultant_speed_ms": 2.94
+        "mean_speed_ms": 2.72,
+        "wind_from_deg": 162,
+        "resultant_speed_ms": 2.72
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 6.7,
-      "cloud_pct": 58.67,
+      "surface_gust_max_ms": 6.1,
+      "cloud_pct": 95.83,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 317.83,
+      "radiation_wm2": 173.0,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2685,58 +2691,28 @@
       ]
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "forecast_lead_days": 2,
       "site": "scout_mtskheta_west_NW_19_49",
       "site_name": "К западу от Мцхеты NW",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 2.18,
-        "wind_from_deg": 151,
-        "resultant_speed_ms": 2.18
+        "mean_speed_ms": 1.95,
+        "wind_from_deg": 145,
+        "resultant_speed_ms": 1.93
       },
       "wind80": {
-        "mean_speed_ms": 3.09,
-        "wind_from_deg": 159,
-        "resultant_speed_ms": 3.09
+        "mean_speed_ms": 2.71,
+        "wind_from_deg": 155,
+        "resultant_speed_ms": 2.69
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 7.1,
-      "cloud_pct": 92.0,
-      "cloud_low_pct": 0.33,
-      "radiation_wm2": 212.0,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "scout_mtskheta_west_NW_19_49",
-      "site_name": "К западу от Мцхеты NW",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 1.88,
-        "wind_from_deg": 152,
-        "resultant_speed_ms": 1.87
-      },
-      "wind80": {
-        "mean_speed_ms": 2.57,
-        "wind_from_deg": 159,
-        "resultant_speed_ms": 2.57
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 5.6,
-      "cloud_pct": 39.33,
+      "surface_gust_max_ms": 6.0,
+      "cloud_pct": 52.5,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 311.5,
+      "radiation_wm2": 291.33,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2746,207 +2722,27 @@
     },
     {
       "date": "2026-12-27",
-      "forecast_lead_days": 4,
-      "site": "scout_mtskheta_west_NW_19_49",
-      "site_name": "К западу от Мцхеты NW",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 1.28,
-        "wind_from_deg": 158,
-        "resultant_speed_ms": 1.26
-      },
-      "wind80": {
-        "mean_speed_ms": 1.73,
-        "wind_from_deg": 160,
-        "resultant_speed_ms": 1.72
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 7.2,
-      "cloud_pct": 62.33,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 267.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "forecast_lead_days": 5,
-      "site": "scout_mtskheta_west_NW_19_49",
-      "site_name": "К западу от Мцхеты NW",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.3,
-        "wind_from_deg": 327,
-        "resultant_speed_ms": 0.28
-      },
-      "wind80": {
-        "mean_speed_ms": 0.43,
-        "wind_from_deg": 323,
-        "resultant_speed_ms": 0.24
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.3,
-      "cloud_pct": 92.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 194.33,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "forecast_lead_days": 6,
-      "site": "scout_mtskheta_west_NW_19_49",
-      "site_name": "К западу от Мцхеты NW",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 5.45,
-        "wind_from_deg": 322,
-        "resultant_speed_ms": 5.45
-      },
-      "wind80": {
-        "mean_speed_ms": 9.02,
-        "wind_from_deg": 318,
-        "resultant_speed_ms": 9.01
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 18.2,
-      "cloud_pct": 82.17,
-      "cloud_low_pct": 18.83,
-      "radiation_wm2": 230.67,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "forecast gusts: verify slope/ridge turbulence",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "forecast_lead_days": 1,
-      "site": "scout_martkopi_SW_44_24",
-      "site_name": "Марткопи SW",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 1.42,
-        "wind_from_deg": 192,
-        "resultant_speed_ms": 1.42
-      },
-      "wind80": {
-        "mean_speed_ms": 1.82,
-        "wind_from_deg": 186,
-        "resultant_speed_ms": 1.81
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 5.3,
-      "cloud_pct": 55.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 321.0,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "forecast_lead_days": 2,
-      "site": "scout_martkopi_SW_44_24",
-      "site_name": "Марткопи SW",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 1.2,
-        "wind_from_deg": 204,
-        "resultant_speed_ms": 1.19
-      },
-      "wind80": {
-        "mean_speed_ms": 1.34,
-        "wind_from_deg": 199,
-        "resultant_speed_ms": 1.32
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.9,
-      "cloud_pct": 92.33,
-      "cloud_low_pct": 0.17,
-      "radiation_wm2": 230.33,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
       "forecast_lead_days": 3,
-      "site": "scout_martkopi_SW_44_24",
-      "site_name": "Марткопи SW",
+      "site": "scout_mtskheta_west_NW_19_49",
+      "site_name": "К западу от Мцхеты NW",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.83,
-        "wind_from_deg": 203,
-        "resultant_speed_ms": 0.83
-      },
-      "wind80": {
-        "mean_speed_ms": 0.72,
-        "wind_from_deg": 184,
-        "resultant_speed_ms": 0.7
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.2,
-      "cloud_pct": 52.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 299.33,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "forecast_lead_days": 4,
-      "site": "scout_martkopi_SW_44_24",
-      "site_name": "Марткопи SW",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
         "mean_speed_ms": 0.62,
-        "wind_from_deg": 200,
-        "resultant_speed_ms": 0.62
+        "wind_from_deg": 134,
+        "resultant_speed_ms": 0.48
       },
       "wind80": {
-        "mean_speed_ms": 0.47,
-        "wind_from_deg": 172,
-        "resultant_speed_ms": 0.36
+        "mean_speed_ms": 0.66,
+        "wind_from_deg": 144,
+        "resultant_speed_ms": 0.55
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 7.2,
-      "cloud_pct": 66.83,
+      "surface_gust_max_ms": 3.2,
+      "cloud_pct": 36.17,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 275.83,
+      "radiation_wm2": 301.67,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -2956,57 +2752,269 @@
     },
     {
       "date": "2026-12-28",
+      "forecast_lead_days": 4,
+      "site": "scout_mtskheta_west_NW_19_49",
+      "site_name": "К западу от Мцхеты NW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.84,
+        "wind_from_deg": 143,
+        "resultant_speed_ms": 0.81
+      },
+      "wind80": {
+        "mean_speed_ms": 1.2,
+        "wind_from_deg": 154,
+        "resultant_speed_ms": 1.19
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 3.3,
+      "cloud_pct": 86.5,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 237.33,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "forecast_lead_days": 5,
+      "site": "scout_mtskheta_west_NW_19_49",
+      "site_name": "К западу от Мцхеты NW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 5.42,
+        "wind_from_deg": 325,
+        "resultant_speed_ms": 5.42
+      },
+      "wind80": {
+        "mean_speed_ms": 8.55,
+        "wind_from_deg": 321,
+        "resultant_speed_ms": 8.54
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 18.2,
+      "cloud_pct": 45.33,
+      "cloud_low_pct": 24.5,
+      "radiation_wm2": 288.33,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "forecast gusts: verify slope/ridge turbulence",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "scout_mtskheta_west_NW_19_49",
+      "site_name": "К западу от Мцхеты NW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 5.02,
+        "wind_from_deg": 318,
+        "resultant_speed_ms": 5.02
+      },
+      "wind80": {
+        "mean_speed_ms": 7.95,
+        "wind_from_deg": 315,
+        "resultant_speed_ms": 7.95
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 16.1,
+      "cloud_pct": 25.83,
+      "cloud_low_pct": 25.17,
+      "radiation_wm2": 273.5,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "forecast gusts: verify slope/ridge turbulence",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "forecast_lead_days": 1,
+      "site": "scout_martkopi_SW_44_24",
+      "site_name": "Марткопи SW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 1.0,
+        "wind_from_deg": 213,
+        "resultant_speed_ms": 0.99
+      },
+      "wind80": {
+        "mean_speed_ms": 1.04,
+        "wind_from_deg": 208,
+        "resultant_speed_ms": 1.01
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 4.6,
+      "cloud_pct": 93.33,
+      "cloud_low_pct": 2.0,
+      "radiation_wm2": 198.83,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "no historical calibration at this site"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "forecast_lead_days": 2,
+      "site": "scout_martkopi_SW_44_24",
+      "site_name": "Марткопи SW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.73,
+        "wind_from_deg": 192,
+        "resultant_speed_ms": 0.73
+      },
+      "wind80": {
+        "mean_speed_ms": 0.76,
+        "wind_from_deg": 175,
+        "resultant_speed_ms": 0.75
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 4.3,
+      "cloud_pct": 61.83,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 283.67,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "forecast_lead_days": 3,
+      "site": "scout_martkopi_SW_44_24",
+      "site_name": "Марткопи SW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.77,
+        "wind_from_deg": 214,
+        "resultant_speed_ms": 0.71
+      },
+      "wind80": {
+        "mean_speed_ms": 0.7,
+        "wind_from_deg": 233,
+        "resultant_speed_ms": 0.63
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 4.1,
+      "cloud_pct": 24.83,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 307.0,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "forecast_lead_days": 4,
+      "site": "scout_martkopi_SW_44_24",
+      "site_name": "Марткопи SW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.55,
+        "wind_from_deg": 204,
+        "resultant_speed_ms": 0.45
+      },
+      "wind80": {
+        "mean_speed_ms": 0.62,
+        "wind_from_deg": 216,
+        "resultant_speed_ms": 0.38
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 3.3,
+      "cloud_pct": 68.67,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 264.83,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-29",
       "forecast_lead_days": 5,
       "site": "scout_martkopi_SW_44_24",
       "site_name": "Марткопи SW",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.47,
-        "wind_from_deg": 250,
-        "resultant_speed_ms": 0.3
+        "mean_speed_ms": 7.09,
+        "wind_from_deg": 318,
+        "resultant_speed_ms": 7.08
       },
       "wind80": {
-        "mean_speed_ms": 0.63,
-        "wind_from_deg": 294,
-        "resultant_speed_ms": 0.36
+        "mean_speed_ms": 10.67,
+        "wind_from_deg": 319,
+        "resultant_speed_ms": 10.66
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.3,
-      "cloud_pct": 89.5,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 218.0,
+      "surface_gust_max_ms": 17.9,
+      "cloud_pct": 77.67,
+      "cloud_low_pct": 76.0,
+      "radiation_wm2": 284.33,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
+        "forecast gusts: verify slope/ridge turbulence",
         "no historical calibration at this site",
         "D-1 training lead does not match today's lead; score withheld"
       ]
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "forecast_lead_days": 6,
       "site": "scout_martkopi_SW_44_24",
       "site_name": "Марткопи SW",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 7.41,
-        "wind_from_deg": 311,
-        "resultant_speed_ms": 7.4
+        "mean_speed_ms": 6.37,
+        "wind_from_deg": 306,
+        "resultant_speed_ms": 6.37
       },
       "wind80": {
-        "mean_speed_ms": 11.48,
-        "wind_from_deg": 312,
-        "resultant_speed_ms": 11.47
+        "mean_speed_ms": 9.87,
+        "wind_from_deg": 307,
+        "resultant_speed_ms": 9.87
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 17.9,
-      "cloud_pct": 88.33,
-      "cloud_low_pct": 57.33,
-      "radiation_wm2": 208.33,
+      "surface_gust_max_ms": 16.1,
+      "cloud_pct": 49.5,
+      "cloud_low_pct": 49.17,
+      "radiation_wm2": 256.0,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -3016,28 +3024,28 @@
       ]
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "forecast_lead_days": 1,
       "site": "scout_martkopi_SW_37_56",
       "site_name": "Марткопи SW",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 1.42,
-        "wind_from_deg": 192,
-        "resultant_speed_ms": 1.42
+        "mean_speed_ms": 1.0,
+        "wind_from_deg": 213,
+        "resultant_speed_ms": 0.99
       },
       "wind80": {
-        "mean_speed_ms": 1.82,
-        "wind_from_deg": 186,
-        "resultant_speed_ms": 1.81
+        "mean_speed_ms": 1.04,
+        "wind_from_deg": 208,
+        "resultant_speed_ms": 1.01
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 5.3,
-      "cloud_pct": 55.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 321.0,
+      "surface_gust_max_ms": 4.6,
+      "cloud_pct": 93.33,
+      "cloud_low_pct": 2.0,
+      "radiation_wm2": 198.83,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -3045,58 +3053,28 @@
       ]
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "forecast_lead_days": 2,
       "site": "scout_martkopi_SW_37_56",
       "site_name": "Марткопи SW",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 1.2,
-        "wind_from_deg": 204,
-        "resultant_speed_ms": 1.19
+        "mean_speed_ms": 0.73,
+        "wind_from_deg": 192,
+        "resultant_speed_ms": 0.73
       },
       "wind80": {
-        "mean_speed_ms": 1.34,
-        "wind_from_deg": 199,
-        "resultant_speed_ms": 1.32
+        "mean_speed_ms": 0.76,
+        "wind_from_deg": 175,
+        "resultant_speed_ms": 0.75
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.9,
-      "cloud_pct": 92.33,
-      "cloud_low_pct": 0.17,
-      "radiation_wm2": 230.33,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "scout_martkopi_SW_37_56",
-      "site_name": "Марткопи SW",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.83,
-        "wind_from_deg": 203,
-        "resultant_speed_ms": 0.83
-      },
-      "wind80": {
-        "mean_speed_ms": 0.72,
-        "wind_from_deg": 184,
-        "resultant_speed_ms": 0.7
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.2,
-      "cloud_pct": 52.0,
+      "surface_gust_max_ms": 4.3,
+      "cloud_pct": 61.83,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 299.33,
+      "radiation_wm2": 283.67,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -3106,27 +3084,389 @@
     },
     {
       "date": "2026-12-27",
+      "forecast_lead_days": 3,
+      "site": "scout_martkopi_SW_37_56",
+      "site_name": "Марткопи SW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.77,
+        "wind_from_deg": 214,
+        "resultant_speed_ms": 0.71
+      },
+      "wind80": {
+        "mean_speed_ms": 0.7,
+        "wind_from_deg": 233,
+        "resultant_speed_ms": 0.63
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 4.1,
+      "cloud_pct": 24.83,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 307.0,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-28",
       "forecast_lead_days": 4,
       "site": "scout_martkopi_SW_37_56",
       "site_name": "Марткопи SW",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.55,
+        "wind_from_deg": 204,
+        "resultant_speed_ms": 0.45
+      },
+      "wind80": {
+        "mean_speed_ms": 0.62,
+        "wind_from_deg": 216,
+        "resultant_speed_ms": 0.38
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 3.3,
+      "cloud_pct": 68.67,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 264.83,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "forecast_lead_days": 5,
+      "site": "scout_martkopi_SW_37_56",
+      "site_name": "Марткопи SW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 7.09,
+        "wind_from_deg": 318,
+        "resultant_speed_ms": 7.08
+      },
+      "wind80": {
+        "mean_speed_ms": 10.67,
+        "wind_from_deg": 319,
+        "resultant_speed_ms": 10.66
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 17.9,
+      "cloud_pct": 77.67,
+      "cloud_low_pct": 76.0,
+      "radiation_wm2": 284.33,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "forecast gusts: verify slope/ridge turbulence",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "scout_martkopi_SW_37_56",
+      "site_name": "Марткопи SW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 6.37,
+        "wind_from_deg": 306,
+        "resultant_speed_ms": 6.37
+      },
+      "wind80": {
+        "mean_speed_ms": 9.87,
+        "wind_from_deg": 307,
+        "resultant_speed_ms": 9.87
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 16.1,
+      "cloud_pct": 49.5,
+      "cloud_low_pct": 49.17,
+      "radiation_wm2": 256.0,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "forecast gusts: verify slope/ridge turbulence",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "forecast_lead_days": 1,
+      "site": "scout_martkopi_NW_87_62",
+      "site_name": "Марткопи NW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 1.0,
+        "wind_from_deg": 213,
+        "resultant_speed_ms": 0.99
+      },
+      "wind80": {
+        "mean_speed_ms": 1.04,
+        "wind_from_deg": 208,
+        "resultant_speed_ms": 1.01
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 4.6,
+      "cloud_pct": 93.33,
+      "cloud_low_pct": 2.0,
+      "radiation_wm2": 198.83,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "no historical calibration at this site"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "forecast_lead_days": 2,
+      "site": "scout_martkopi_NW_87_62",
+      "site_name": "Марткопи NW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.73,
+        "wind_from_deg": 192,
+        "resultant_speed_ms": 0.73
+      },
+      "wind80": {
+        "mean_speed_ms": 0.76,
+        "wind_from_deg": 175,
+        "resultant_speed_ms": 0.75
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 4.3,
+      "cloud_pct": 61.83,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 283.67,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "forecast_lead_days": 3,
+      "site": "scout_martkopi_NW_87_62",
+      "site_name": "Марткопи NW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.77,
+        "wind_from_deg": 214,
+        "resultant_speed_ms": 0.71
+      },
+      "wind80": {
+        "mean_speed_ms": 0.7,
+        "wind_from_deg": 233,
+        "resultant_speed_ms": 0.63
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 4.1,
+      "cloud_pct": 24.83,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 307.0,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "forecast_lead_days": 4,
+      "site": "scout_martkopi_NW_87_62",
+      "site_name": "Марткопи NW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 0.55,
+        "wind_from_deg": 204,
+        "resultant_speed_ms": 0.45
+      },
+      "wind80": {
+        "mean_speed_ms": 0.62,
+        "wind_from_deg": 216,
+        "resultant_speed_ms": 0.38
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 3.3,
+      "cloud_pct": 68.67,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 264.83,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "forecast_lead_days": 5,
+      "site": "scout_martkopi_NW_87_62",
+      "site_name": "Марткопи NW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 7.09,
+        "wind_from_deg": 318,
+        "resultant_speed_ms": 7.08
+      },
+      "wind80": {
+        "mean_speed_ms": 10.67,
+        "wind_from_deg": 319,
+        "resultant_speed_ms": 10.66
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 17.9,
+      "cloud_pct": 77.67,
+      "cloud_low_pct": 76.0,
+      "radiation_wm2": 284.33,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "forecast gusts: verify slope/ridge turbulence",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "scout_martkopi_NW_87_62",
+      "site_name": "Марткопи NW",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 6.37,
+        "wind_from_deg": 306,
+        "resultant_speed_ms": 6.37
+      },
+      "wind80": {
+        "mean_speed_ms": 9.87,
+        "wind_from_deg": 307,
+        "resultant_speed_ms": 9.87
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 16.1,
+      "cloud_pct": 49.5,
+      "cloud_low_pct": 49.17,
+      "radiation_wm2": 256.0,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "forecast gusts: verify slope/ridge turbulence",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "forecast_lead_days": 1,
+      "site": "scout_kojori_NE_59_79",
+      "site_name": "Коджори NE",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 1.83,
+        "wind_from_deg": 153,
+        "resultant_speed_ms": 1.83
+      },
+      "wind80": {
+        "mean_speed_ms": 2.72,
+        "wind_from_deg": 162,
+        "resultant_speed_ms": 2.72
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 6.1,
+      "cloud_pct": 95.83,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 173.0,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "no historical calibration at this site"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "forecast_lead_days": 2,
+      "site": "scout_kojori_NE_59_79",
+      "site_name": "Коджори NE",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 1.95,
+        "wind_from_deg": 145,
+        "resultant_speed_ms": 1.93
+      },
+      "wind80": {
+        "mean_speed_ms": 2.71,
+        "wind_from_deg": 155,
+        "resultant_speed_ms": 2.69
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 6.0,
+      "cloud_pct": 52.5,
+      "cloud_low_pct": 0.0,
+      "radiation_wm2": 291.33,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "forecast_lead_days": 3,
+      "site": "scout_kojori_NE_59_79",
+      "site_name": "Коджори NE",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
         "mean_speed_ms": 0.62,
-        "wind_from_deg": 200,
-        "resultant_speed_ms": 0.62
+        "wind_from_deg": 134,
+        "resultant_speed_ms": 0.48
       },
       "wind80": {
-        "mean_speed_ms": 0.47,
-        "wind_from_deg": 172,
-        "resultant_speed_ms": 0.36
+        "mean_speed_ms": 0.66,
+        "wind_from_deg": 144,
+        "resultant_speed_ms": 0.55
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 7.2,
-      "cloud_pct": 66.83,
+      "surface_gust_max_ms": 3.2,
+      "cloud_pct": 36.17,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 275.83,
+      "radiation_wm2": 301.67,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -3136,27 +3476,27 @@
     },
     {
       "date": "2026-12-28",
-      "forecast_lead_days": 5,
-      "site": "scout_martkopi_SW_37_56",
-      "site_name": "Марткопи SW",
+      "forecast_lead_days": 4,
+      "site": "scout_kojori_NE_59_79",
+      "site_name": "Коджори NE",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.47,
-        "wind_from_deg": 250,
-        "resultant_speed_ms": 0.3
+        "mean_speed_ms": 0.84,
+        "wind_from_deg": 143,
+        "resultant_speed_ms": 0.81
       },
       "wind80": {
-        "mean_speed_ms": 0.63,
-        "wind_from_deg": 294,
-        "resultant_speed_ms": 0.36
+        "mean_speed_ms": 1.2,
+        "wind_from_deg": 154,
+        "resultant_speed_ms": 1.19
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
       "surface_gust_max_ms": 3.3,
-      "cloud_pct": 89.5,
+      "cloud_pct": 86.5,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 218.0,
+      "radiation_wm2": 237.33,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -3166,27 +3506,27 @@
     },
     {
       "date": "2026-12-29",
-      "forecast_lead_days": 6,
-      "site": "scout_martkopi_SW_37_56",
-      "site_name": "Марткопи SW",
+      "forecast_lead_days": 5,
+      "site": "scout_kojori_NE_59_79",
+      "site_name": "Коджори NE",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 7.41,
-        "wind_from_deg": 311,
-        "resultant_speed_ms": 7.4
+        "mean_speed_ms": 5.42,
+        "wind_from_deg": 325,
+        "resultant_speed_ms": 5.42
       },
       "wind80": {
-        "mean_speed_ms": 11.48,
-        "wind_from_deg": 312,
-        "resultant_speed_ms": 11.47
+        "mean_speed_ms": 8.55,
+        "wind_from_deg": 321,
+        "resultant_speed_ms": 8.54
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 17.9,
-      "cloud_pct": 88.33,
-      "cloud_low_pct": 57.33,
-      "radiation_wm2": 208.33,
+      "surface_gust_max_ms": 18.2,
+      "cloud_pct": 45.33,
+      "cloud_low_pct": 24.5,
+      "radiation_wm2": 288.33,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -3196,28 +3536,59 @@
       ]
     },
     {
-      "date": "2026-12-24",
-      "forecast_lead_days": 1,
-      "site": "scout_martkopi_NW_87_62",
-      "site_name": "Марткопи NW",
+      "date": "2026-12-30",
+      "forecast_lead_days": 6,
+      "site": "scout_kojori_NE_59_79",
+      "site_name": "Коджори NE",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 1.42,
-        "wind_from_deg": 192,
-        "resultant_speed_ms": 1.42
+        "mean_speed_ms": 5.02,
+        "wind_from_deg": 318,
+        "resultant_speed_ms": 5.02
       },
       "wind80": {
-        "mean_speed_ms": 1.82,
-        "wind_from_deg": 186,
-        "resultant_speed_ms": 1.81
+        "mean_speed_ms": 7.95,
+        "wind_from_deg": 315,
+        "resultant_speed_ms": 7.95
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 5.3,
-      "cloud_pct": 55.0,
+      "surface_gust_max_ms": 16.1,
+      "cloud_pct": 25.83,
+      "cloud_low_pct": 25.17,
+      "radiation_wm2": 273.5,
+      "rain_daytime_mm": 0,
+      "trained_flight_signature_prediction": null,
+      "unverified_reasons": [
+        "forecast gusts: verify slope/ridge turbulence",
+        "no historical calibration at this site",
+        "D-1 training lead does not match today's lead; score withheld"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "forecast_lead_days": 1,
+      "site": "scout_kojori_SE_82_99",
+      "site_name": "Коджори SE",
+      "model": "ecmwf_ifs025",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
+      "training_site_day_cases": 0,
+      "wind10": {
+        "mean_speed_ms": 1.83,
+        "wind_from_deg": 153,
+        "resultant_speed_ms": 1.83
+      },
+      "wind80": {
+        "mean_speed_ms": 2.72,
+        "wind_from_deg": 162,
+        "resultant_speed_ms": 2.72
+      },
+      "wind_component_to_confirmed_windward_slope_ms": null,
+      "surface_gust_max_ms": 6.1,
+      "cloud_pct": 95.83,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 321.0,
+      "radiation_wm2": 173.0,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -3225,58 +3596,28 @@
       ]
     },
     {
-      "date": "2026-12-25",
-      "forecast_lead_days": 2,
-      "site": "scout_martkopi_NW_87_62",
-      "site_name": "Марткопи NW",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 1.2,
-        "wind_from_deg": 204,
-        "resultant_speed_ms": 1.19
-      },
-      "wind80": {
-        "mean_speed_ms": 1.34,
-        "wind_from_deg": 199,
-        "resultant_speed_ms": 1.32
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.9,
-      "cloud_pct": 92.33,
-      "cloud_low_pct": 0.17,
-      "radiation_wm2": 230.33,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
       "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "scout_martkopi_NW_87_62",
-      "site_name": "Марткопи NW",
+      "forecast_lead_days": 2,
+      "site": "scout_kojori_SE_82_99",
+      "site_name": "Коджори SE",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.83,
-        "wind_from_deg": 203,
-        "resultant_speed_ms": 0.83
+        "mean_speed_ms": 1.95,
+        "wind_from_deg": 145,
+        "resultant_speed_ms": 1.93
       },
       "wind80": {
-        "mean_speed_ms": 0.72,
-        "wind_from_deg": 184,
-        "resultant_speed_ms": 0.7
+        "mean_speed_ms": 2.71,
+        "wind_from_deg": 155,
+        "resultant_speed_ms": 2.69
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 4.2,
-      "cloud_pct": 52.0,
+      "surface_gust_max_ms": 6.0,
+      "cloud_pct": 52.5,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 299.33,
+      "radiation_wm2": 291.33,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -3286,27 +3627,27 @@
     },
     {
       "date": "2026-12-27",
-      "forecast_lead_days": 4,
-      "site": "scout_martkopi_NW_87_62",
-      "site_name": "Марткопи NW",
+      "forecast_lead_days": 3,
+      "site": "scout_kojori_SE_82_99",
+      "site_name": "Коджори SE",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
         "mean_speed_ms": 0.62,
-        "wind_from_deg": 200,
-        "resultant_speed_ms": 0.62
+        "wind_from_deg": 134,
+        "resultant_speed_ms": 0.48
       },
       "wind80": {
-        "mean_speed_ms": 0.47,
-        "wind_from_deg": 172,
-        "resultant_speed_ms": 0.36
+        "mean_speed_ms": 0.66,
+        "wind_from_deg": 144,
+        "resultant_speed_ms": 0.55
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 7.2,
-      "cloud_pct": 66.83,
+      "surface_gust_max_ms": 3.2,
+      "cloud_pct": 36.17,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 275.83,
+      "radiation_wm2": 301.67,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -3316,27 +3657,27 @@
     },
     {
       "date": "2026-12-28",
-      "forecast_lead_days": 5,
-      "site": "scout_martkopi_NW_87_62",
-      "site_name": "Марткопи NW",
+      "forecast_lead_days": 4,
+      "site": "scout_kojori_SE_82_99",
+      "site_name": "Коджори SE",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 0.47,
-        "wind_from_deg": 250,
-        "resultant_speed_ms": 0.3
+        "mean_speed_ms": 0.84,
+        "wind_from_deg": 143,
+        "resultant_speed_ms": 0.81
       },
       "wind80": {
-        "mean_speed_ms": 0.63,
-        "wind_from_deg": 294,
-        "resultant_speed_ms": 0.36
+        "mean_speed_ms": 1.2,
+        "wind_from_deg": 154,
+        "resultant_speed_ms": 1.19
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
       "surface_gust_max_ms": 3.3,
-      "cloud_pct": 89.5,
+      "cloud_pct": 86.5,
       "cloud_low_pct": 0.0,
-      "radiation_wm2": 218.0,
+      "radiation_wm2": 237.33,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -3346,27 +3687,27 @@
     },
     {
       "date": "2026-12-29",
-      "forecast_lead_days": 6,
-      "site": "scout_martkopi_NW_87_62",
-      "site_name": "Марткопи NW",
+      "forecast_lead_days": 5,
+      "site": "scout_kojori_SE_82_99",
+      "site_name": "Коджори SE",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 7.41,
-        "wind_from_deg": 311,
-        "resultant_speed_ms": 7.4
+        "mean_speed_ms": 5.42,
+        "wind_from_deg": 325,
+        "resultant_speed_ms": 5.42
       },
       "wind80": {
-        "mean_speed_ms": 11.48,
-        "wind_from_deg": 312,
-        "resultant_speed_ms": 11.47
+        "mean_speed_ms": 8.55,
+        "wind_from_deg": 321,
+        "resultant_speed_ms": 8.54
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 17.9,
-      "cloud_pct": 88.33,
-      "cloud_low_pct": 57.33,
-      "radiation_wm2": 208.33,
+      "surface_gust_max_ms": 18.2,
+      "cloud_pct": 45.33,
+      "cloud_low_pct": 24.5,
+      "radiation_wm2": 288.33,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
@@ -3376,357 +3717,28 @@
       ]
     },
     {
-      "date": "2026-12-24",
-      "forecast_lead_days": 1,
-      "site": "scout_kojori_NE_59_79",
-      "site_name": "Коджори NE",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 2.18,
-        "wind_from_deg": 151,
-        "resultant_speed_ms": 2.17
-      },
-      "wind80": {
-        "mean_speed_ms": 2.94,
-        "wind_from_deg": 154,
-        "resultant_speed_ms": 2.94
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 6.7,
-      "cloud_pct": 58.67,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 317.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "forecast_lead_days": 2,
-      "site": "scout_kojori_NE_59_79",
-      "site_name": "Коджори NE",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 2.18,
-        "wind_from_deg": 151,
-        "resultant_speed_ms": 2.18
-      },
-      "wind80": {
-        "mean_speed_ms": 3.09,
-        "wind_from_deg": 159,
-        "resultant_speed_ms": 3.09
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 7.1,
-      "cloud_pct": 92.0,
-      "cloud_low_pct": 0.33,
-      "radiation_wm2": 212.0,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "scout_kojori_NE_59_79",
-      "site_name": "Коджори NE",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 1.88,
-        "wind_from_deg": 152,
-        "resultant_speed_ms": 1.87
-      },
-      "wind80": {
-        "mean_speed_ms": 2.57,
-        "wind_from_deg": 159,
-        "resultant_speed_ms": 2.57
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 5.6,
-      "cloud_pct": 39.33,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 311.5,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "forecast_lead_days": 4,
-      "site": "scout_kojori_NE_59_79",
-      "site_name": "Коджори NE",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 1.28,
-        "wind_from_deg": 158,
-        "resultant_speed_ms": 1.26
-      },
-      "wind80": {
-        "mean_speed_ms": 1.73,
-        "wind_from_deg": 160,
-        "resultant_speed_ms": 1.72
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 7.2,
-      "cloud_pct": 62.33,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 267.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "forecast_lead_days": 5,
-      "site": "scout_kojori_NE_59_79",
-      "site_name": "Коджори NE",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.3,
-        "wind_from_deg": 327,
-        "resultant_speed_ms": 0.28
-      },
-      "wind80": {
-        "mean_speed_ms": 0.43,
-        "wind_from_deg": 323,
-        "resultant_speed_ms": 0.24
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.3,
-      "cloud_pct": 92.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 194.33,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "forecast_lead_days": 6,
-      "site": "scout_kojori_NE_59_79",
-      "site_name": "Коджори NE",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 5.45,
-        "wind_from_deg": 322,
-        "resultant_speed_ms": 5.45
-      },
-      "wind80": {
-        "mean_speed_ms": 9.02,
-        "wind_from_deg": 318,
-        "resultant_speed_ms": 9.01
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 18.2,
-      "cloud_pct": 82.17,
-      "cloud_low_pct": 18.83,
-      "radiation_wm2": 230.67,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "forecast gusts: verify slope/ridge turbulence",
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "forecast_lead_days": 1,
-      "site": "scout_kojori_SE_82_99",
-      "site_name": "Коджори SE",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 2.18,
-        "wind_from_deg": 151,
-        "resultant_speed_ms": 2.17
-      },
-      "wind80": {
-        "mean_speed_ms": 2.94,
-        "wind_from_deg": 154,
-        "resultant_speed_ms": 2.94
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 6.7,
-      "cloud_pct": 58.67,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 317.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "forecast_lead_days": 2,
-      "site": "scout_kojori_SE_82_99",
-      "site_name": "Коджори SE",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 2.18,
-        "wind_from_deg": 151,
-        "resultant_speed_ms": 2.18
-      },
-      "wind80": {
-        "mean_speed_ms": 3.09,
-        "wind_from_deg": 159,
-        "resultant_speed_ms": 3.09
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 7.1,
-      "cloud_pct": 92.0,
-      "cloud_low_pct": 0.33,
-      "radiation_wm2": 212.0,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "forecast_lead_days": 3,
-      "site": "scout_kojori_SE_82_99",
-      "site_name": "Коджори SE",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 1.88,
-        "wind_from_deg": 152,
-        "resultant_speed_ms": 1.87
-      },
-      "wind80": {
-        "mean_speed_ms": 2.57,
-        "wind_from_deg": 159,
-        "resultant_speed_ms": 2.57
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 5.6,
-      "cloud_pct": 39.33,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 311.5,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "forecast_lead_days": 4,
-      "site": "scout_kojori_SE_82_99",
-      "site_name": "Коджори SE",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 1.28,
-        "wind_from_deg": 158,
-        "resultant_speed_ms": 1.26
-      },
-      "wind80": {
-        "mean_speed_ms": 1.73,
-        "wind_from_deg": 160,
-        "resultant_speed_ms": 1.72
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 7.2,
-      "cloud_pct": 62.33,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 267.83,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "forecast_lead_days": 5,
-      "site": "scout_kojori_SE_82_99",
-      "site_name": "Коджори SE",
-      "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
-      "training_site_day_cases": 0,
-      "wind10": {
-        "mean_speed_ms": 0.3,
-        "wind_from_deg": 327,
-        "resultant_speed_ms": 0.28
-      },
-      "wind80": {
-        "mean_speed_ms": 0.43,
-        "wind_from_deg": 323,
-        "resultant_speed_ms": 0.24
-      },
-      "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 3.3,
-      "cloud_pct": 92.0,
-      "cloud_low_pct": 0.0,
-      "radiation_wm2": 194.33,
-      "rain_daytime_mm": 0,
-      "trained_flight_signature_prediction": null,
-      "unverified_reasons": [
-        "no historical calibration at this site",
-        "D-1 training lead does not match today's lead; score withheld"
-      ]
-    },
-    {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "forecast_lead_days": 6,
       "site": "scout_kojori_SE_82_99",
       "site_name": "Коджори SE",
       "model": "ecmwf_ifs025",
-      "model_issued_time": "2026-12-23T09:01:46.555507+00:00",
+      "model_issued_time": "2026-12-24T09:16:10.180171+00:00",
       "training_site_day_cases": 0,
       "wind10": {
-        "mean_speed_ms": 5.45,
-        "wind_from_deg": 322,
-        "resultant_speed_ms": 5.45
+        "mean_speed_ms": 5.02,
+        "wind_from_deg": 318,
+        "resultant_speed_ms": 5.02
       },
       "wind80": {
-        "mean_speed_ms": 9.02,
-        "wind_from_deg": 318,
-        "resultant_speed_ms": 9.01
+        "mean_speed_ms": 7.95,
+        "wind_from_deg": 315,
+        "resultant_speed_ms": 7.95
       },
       "wind_component_to_confirmed_windward_slope_ms": null,
-      "surface_gust_max_ms": 18.2,
-      "cloud_pct": 82.17,
-      "cloud_low_pct": 18.83,
-      "radiation_wm2": 230.67,
+      "surface_gust_max_ms": 16.1,
+      "cloud_pct": 25.83,
+      "cloud_low_pct": 25.17,
+      "radiation_wm2": 273.5,
       "rain_daytime_mm": 0,
       "trained_flight_signature_prediction": null,
       "unverified_reasons": [
