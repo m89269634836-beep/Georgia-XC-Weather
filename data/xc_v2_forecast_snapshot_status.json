@@ -1,7 +1,7 @@
 {
-  "last_issued_utc": "2026-12-26T08:59:28.182416+00:00",
-  "snapshot_path": "data/forecast_issue_snapshots/xc_wind_20261226_085928UTC.json.gz",
+  "last_issued_utc": "2026-12-27T09:22:55.527202+00:00",
+  "snapshot_path": "data/forecast_issue_snapshots/xc_wind_20261227_092255UTC.json.gz",
   "sites": 20,
   "records": 480,
-  "size_bytes": 16203
+  "size_bytes": 16206
 }
